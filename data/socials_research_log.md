@@ -7998,3 +7998,46 @@ The Belichick market has the most real-world story but the spread (16 cents wide
 
 ---
 
+
+## 2026-11-29
+
+### Market Review
+
+**Date context:** November 29, 2026. Reviewing 32 liquid near-term markets for catalyst-driven mispricings.
+
+---
+
+### Pick 1: KXWARSHOUT-26JUL-27JAN01 — Kevin Warsh out as Fed Chair?
+**Bid/Ask:** 0.01/0.02 | **Vol:** $2,429
+
+**Catalyst:** Warsh was confirmed as Fed Chair in early 2026 replacing Powell. As of late November 2026, there is no credible public reporting of Trump souring on Warsh — Warsh has largely aligned with administration preferences on rate policy. The 1–2 cent ask prices this as a ~1.5% chance of departure by Jan 2027, which is roughly fair to slightly *overpriced* given the very short window (33 days). No actionable edge — **skip**.
+
+---
+
+### Pick 2: KXONIONACT-30JAN01-27JAN01 — Will the Onion Futures Act be repealed?
+**Bid/Ask:** 0.01/0.02 | **Vol:** $276,167
+
+**Catalyst:** The Onion Futures Act repeal has been periodically discussed as part of broader deregulation pushes. The DOGE-era deregulatory wave in 2025–2026 did generate some chatter, but no bill has passed committee or received a floor vote. With Congress focused on budget reconciliation heading into year-end, there is essentially zero legislative bandwidth for a niche commodity repeal in 33 days. Fair value: ~1%. Market ask at 2 cents is *at or above* fair value. **No edge — skip.**
+
+---
+
+### Pick 3: KXMAMDANIOUT-26AUG-27JAN01 — Zohran Mamdani out as NYC Mayor?
+**Bid/Ask:** 0.00/0.01 | **Vol:** $16,297
+
+**Catalyst:** Mamdani won the NYC mayoral race and took office in January 2026. There is no credible reporting of resignation, recall, or removal proceedings as of late November 2026. The ask at 1 cent implies ~0.5–1% probability. This is essentially priced correctly for a black-swan departure — no meaningful edge to buy or sell. **Skip.**
+
+---
+
+### Pick 4: KXNCAAFCOACHLEAVE-26BBEL-010127 — Belichick leaves UNC by Jan 2027
+**Bid/Ask:** 0.04/0.16 | **Vol:** $8,815
+
+**Catalyst:** Spread of 12 cents is enormous. UNC's 2026 season performance is the key variable. If the Tar Heels finished poorly (consistent with preseason expectations given roster limitations), there is active speculation about Belichick's future. However, mid-season departures are rare and the ask at 16 cents seems high for a ~33-day window. The 1.6-day contract (120126) cleared with bid=0 ask=0.13, suggesting near-term departure priced low. The January contract at 16 cents ask feels **overpriced** — fair value closer to 6–8 cents. But this is sports-adjacent coaching; the prompt says skip sports. **Skip per rules.**
+
+---
+
+### Conclusion: **No actionable picks today.**
+
+The liquid markets (Onion Act, Taiwan Level 4, AGI) are either correctly priced near-zero or lack a specific near-term catalyst within the 33-day window. Spreads on lower-volume markets are too wide for a $50–100 retail bot to capture edge cleanly. Recommend holding cash until a sharper catalyst emerges.
+
+---
+

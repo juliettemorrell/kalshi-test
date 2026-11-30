@@ -8041,3 +8041,51 @@ The liquid markets (Onion Act, Taiwan Level 4, AGI) are either correctly priced 
 
 ---
 
+
+## 2026-11-30
+
+### Market Scan — Non-Weather, Catalyst-Driven
+
+**Universe assessment:** Most markets here are either long-dated milestone bets (Millennium Prize Problems, AGI) with no near-term catalyst, sports coaching tenure bets where sportsbooks dominate, or deeply illiquid (<$1k vol) entertainment/politics markets with wide spreads. I'm flagging the few where a real edge story exists.
+
+---
+
+### Pick 1: `KXLLMCHESS-30-27` — Will an LLM beat a grandmaster in chess?
+**Bid/Ask:** 0.14/0.15 | **Vol:** $5,990 | **Days:** 32
+
+**Catalyst:** This market is almost certainly **NO** and is fairly priced at ~14-15¢, but the question is *how* it's defined. Pure LLMs (no engine assistance) consistently blunder tactics at GM level even in late 2026 — this is a known benchmark failure. No credible announcement has emerged of an LLM clearing this bar under fair test conditions. The bid at 14¢ looks like residual hype premium. **Sell YES / buy NO** at 85¢ implied.
+
+**Fair probability:** ~8-10% | **Edge:** ~4-6¢ on the NO side
+**Confidence:** Medium (depends heavily on exact resolution criteria — if "LLM with tool use" counts, edge collapses)
+
+---
+
+### Pick 2: `KXFDAAPPROVE-MDMA-27JAN01` — Will the FDA approve MDMA for PTSD?
+**Bid/Ask:** 0.01/0.07 | **Vol:** $1,287 | **Days:** 31.6
+
+**Catalyst:** FDA issued a **Complete Response Letter rejecting MDMA-assisted therapy (Lykos Therapeutics) in August 2024**, citing data integrity concerns and requiring a new Phase 3 trial. As of late 2026, no new trial has completed. The 1-7¢ spread is wide but the true probability is essentially zero within this 32-day window. The ask at 7¢ is a gift to NO buyers.
+
+**Fair probability:** ~1-2% | **Edge:** ~5¢ buying NO (selling YES)
+**Confidence:** High — regulatory timeline makes approval by Jan 2027 implausible without extraordinary undisclosed action.
+
+---
+
+### No Pick: `KXONIONACT-30JAN01-27JAN01` — Onion Futures Act repeal
+Bid at 1¢/ask 2¢. Near-zero probability and no legislative catalyst. Spread too tight for meaningful return on $50-100.
+
+### No Pick: Math Millennium Problems (P vs NP, Hodge, Birch, Yang-Mills, Collatz)
+No credible near-term resolution signals. Pure lottery tickets; pass.
+
+---
+
+### Bot Actions
+
+| Ticker | Side | Size | Rationale |
+|--------|------|------|-----------|
+| `KXLLMCHESS-30-27` | NO @ ~0.86 | $40 | Hype premium on hard benchmark |
+| `KXFDAAPPROVE-MDMA-27JAN01` | NO @ ~0.93 | $50 | FDA CRL + no trial = near-zero |
+
+**Total deployed:** ~$90 of $100 budget. Both are NO positions on markets with identifiable hard blockers and 30-day horizons short enough to hold to resolution.
+
+---
+

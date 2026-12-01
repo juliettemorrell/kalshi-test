@@ -8089,3 +8089,49 @@ No credible near-term resolution signals. Pure lottery tickets; pass.
 
 ---
 
+
+## 2026-12-01
+
+### Market Assessment
+
+Most of these markets are either (a) ultra-low-probability long-shots with wide spreads that eat any edge, (b) math/science conjecture markets with no plausible near-term catalyst, or (c) sports coach markets where local beat reporters dominate information. Honest screen: very thin pickings.
+
+---
+
+### Pick 1: `KXLLMCHESS-30-27` — Will an LLM beat a grandmaster in chess?
+**Bid/Ask: 0.13 / 0.14 | Vol: $6,034 | Settles ~Jan 1**
+
+**Catalyst:** This market is likely mispriced *downward* but the question matters enormously for resolution criteria. Pure LLMs (not engine-assisted) still hallucinate move legality and lack the search tree that stockfish-style engines use. As of late 2026, no credible public demo has shown a raw LLM defeating a GM in a standard game under controlled conditions. The 13–14¢ range actually seems *roughly fair to slightly rich* given the 31-day window. No imminent catalyst (no announced benchmark event, no major model release confirmed before Jan 1).
+
+**Verdict: Pass.** Can't construct a directional edge without a specific catalyst.
+
+---
+
+### Pick 2: `KXWARSHOUT-26JUL-27JAN01` — Kevin Warsh out as Fed Chair?
+**Bid/Ask: 0.01 / 0.02 | Vol: $2,429 | Settles ~Jan 1**
+
+**Catalyst:** Warsh was confirmed as Fed Chair earlier in 2026 replacing Powell. Fed Chair removals are constitutionally contested and politically explosive. There is no credible reporting as of December 2026 of Trump (or any administration actor) moving to oust Warsh within 31 days. The 1–2¢ price is essentially noise/lottery. No actionable edge — the ask is already near the floor, and fair value is probably 1–2¢.
+
+**Verdict: Pass.** Already priced at near-zero; spread is 100% of bid.
+
+---
+
+### Pick 3: `KXFDAAPPROVE-MDMA-27JAN01` — FDA approve MDMA for PTSD?
+**Bid/Ask: 0.01 / 0.08 | Vol: $1,287 | Settles ~Jan 1**
+
+**Catalyst:** The FDA rejected LYKOS Therapeutics' MDMA-assisted therapy NDA in August 2024, requesting an additional Phase 3 trial. As of December 2026, no new NDA resubmission has been publicly confirmed as complete and under active review for a decision within 30 days. The **ask of 8¢ is significantly overpriced** relative to fair value (~1–2¢). The spread is enormous (7¢ wide), meaning the *bid side* at 1¢ is where fair value sits.
+
+**Action: SELL (No) at 0.08 ask / fade by buying NO contracts.** Fair value ≈ 2¢. Edge ≈ ~6¢ per contract.
+**Confidence: Medium.** Risk is an unexpected accelerated review announcement, but no pipeline signal supports this.
+**Size: $30–40** given low volume and wide spread.
+
+---
+
+### Summary Table
+
+| Ticker | Action | Edge Est. | Confidence |
+|---|---|---|---|
+| KXFDAAPPROVE-MDMA-27JAN01 | Sell Yes / Buy No | ~6¢ | Medium |
+
+---
+

@@ -8135,3 +8135,53 @@ Most of these markets are either (a) ultra-low-probability long-shots with wide 
 
 ---
 
+
+## 2026-12-02
+
+### Market Scan Summary
+
+Most of this universe is long-dated "black swan" math/science prizes, sports coaching speculation, or ultra-low-probability political novelties. Genuine catalyst-driven mispricings are scarce. Here's my honest assessment:
+
+---
+
+### Pick 1: `KXNCAAFCOACHLEAVE-26KWHI-010127` — Kyle Whittingham leaves **Michigan**
+
+**Wait — this is a data error.** Whittingham coaches Utah, not Michigan. The ticker/title mismatch aside, bid=0.74/ask=0.75 implies ~74% probability he leaves by Jan 1. This is plausible: Whittingham announced his retirement from Utah effective after the 2026 season, which was widely reported in fall 2026. If the market resolves on him leaving Utah (not Michigan — likely a Kalshi labeling bug), **YES at 0.74 is probably fair-to-slightly-cheap** given the retirement is confirmed and just needs to formally execute.
+
+- **Fair prob:** ~88% (retirement announced, just clock running out)
+- **Edge:** ~+13¢ on ask
+- **Confidence:** Medium (title/ticker ambiguity is a real resolution risk — if Kalshi resolves literally on "Michigan" this loses)
+- **Bet:** Skip due to resolution language risk. Flagged, not traded.
+
+---
+
+### Pick 2: `KXFDAAPPROVE-MDMA-27JAN01` — FDA approves MDMA for PTSD
+
+**Catalyst:** MAPS/Lykos Therapeutics received a Complete Response Letter (CRL) from the FDA in August 2024 rejecting MDMA-assisted therapy, requesting an additional Phase 3 trial. As of December 2026, no new trial has completed. Approval by Jan 1, 2027 is essentially impossible on this timeline.
+
+- **Market:** bid=0.01/ask=0.04
+- **Fair prob:** ~1-2%
+- **Edge on NO:** Selling YES at 0.01 bid nets almost nothing; not worth the friction. **Skip** — edge exists in direction but position size makes it unactionable at $50-100 scale.
+
+---
+
+### Pick 3: `KXWARSHOUT-26JUL-27JAN01` — Kevin Warsh out as Fed Chair
+
+**Catalyst:** Warsh was confirmed as Fed Chair in early 2026. As of December 2026, there are no credible public reports of his removal or resignation. Trump has publicly praised his appointment. The bid=0.01/ask=0.02 is roughly fair — this is a ~1-2% tail risk market with no active catalyst. **No edge.**
+
+---
+
+### Actionable Decision
+
+**0 trades recommended.**
+
+**Reasoning:**
+- The liquid markets (Onion Act, Taiwan Level 4, AGI) are either low-probability tail events with tiny spreads offering no exploitable edge, or lack a specific near-term catalyst.
+- The Whittingham market has real edge but unacceptable resolution-language risk given the ticker/title mismatch.
+- MDMA/FDA is correctly priced near zero; position too small to matter.
+- Remaining markets are math conjectures or novelty items with no news catalyst.
+
+**Honest verdict:** This universe doesn't have a clean $50-100 retail play today. Forcing a bet here risks paying spread on noise.
+
+---
+

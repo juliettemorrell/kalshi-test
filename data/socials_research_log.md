@@ -8185,3 +8185,52 @@ Most of this universe is long-dated "black swan" math/science prizes, sports coa
 
 ---
 
+
+## 2026-12-03
+
+### Market Review — Actionable Picks
+
+**Universe problem upfront:** Most of these markets are either long-horizon unsolvable math problems (Millennium Prize), sports coach departures with no news hook, or deeply illiquid with spreads too wide for a $50-100 bot. I'm being honest about where real edge exists.
+
+---
+
+### Pick 1: `KXTAIWANLVL4-27JAN01` — US Level 4 Travel Advisory for Taiwan
+**Bid/Ask:** 0.0080 / 0.0140 | Vol: $237K | 28.6d
+
+**Catalyst:** No credible near-term trigger. The State Department has not signaled any Taiwan advisory upgrade. Cross-strait tensions have not materially escalated beyond baseline since mid-2026; no PLA exercises or crisis events in the past 30 days. The current advisory is Level 2.
+
+**Edge:** Market is already pricing ~1% fair. This is **correctly priced near zero** — no edge. Skip.
+
+---
+
+### Pick 2: `KXWARSHOUT-26JUL-27JAN01` — Kevin Warsh Out as Fed Chair?
+**Bid/Ask:** 0.0100 / 0.0200 | Vol: $2,460 | 28.6d
+
+**Catalyst:** Warsh was confirmed as Fed Chair in early 2026. As of December 2026, there is no credible reporting of removal or resignation. Fed Chair removal requires either resignation or congressional action — no such signals exist. Trump has publicly expressed satisfaction with Warsh's rate posture.
+
+**Fair probability:** ~1-2%. Ask at 0.02 is fair value at best, no positive edge. **Skip.**
+
+---
+
+### Pick 3: `KXNCAAFCOACHLEAVE-26KWHI-010127` — Kyle Whittingham Leave **Michigan** by Jan 1
+**Bid/Ask:** 0.84 / 0.90 | Vol: $36K | 28.6d
+
+**Note:** Ticker says Michigan but Whittingham coaches Utah. This appears to be a resolution question about whether he's already left/announced departure. The 59.6d version (`-020127`, bid 0.87/0.88) has $15K volume at a tighter spread.
+
+**Genuine edge check:** Wide bid-ask (6 cents on a ~$0.87 market) and category confusion make this a sportsbook-adjacent play. Skipping per instructions.
+
+---
+
+### Verdict: **No actionable picks today.**
+
+**Reasons:**
+- The highest-volume liquid market (`KXONIONACT`, $4.9M) has a 0/1¢ bid/ask — essentially a junk spread.
+- Math/science conjecture markets are priced correctly near zero for a 1-month window.
+- Sports markets dominate the liquid end; excluded per instructions.
+- Remaining markets (Bloomberg IPO, Airtable IPO, MDMA FDA) have spreads of 100-800% over bid and no specific catalyst in the past week to suggest mispricing.
+- For a $50-100 bot, transaction costs and spread consume any theoretical edge on thinly traded markets.
+
+**What to watch:** If a State Dept Taiwan warning or credible Fed Chair drama surfaces in headlines, `KXTAIWANLVL4` and `KXWARSHOUT` could reprice fast. No trigger today.
+
+---
+

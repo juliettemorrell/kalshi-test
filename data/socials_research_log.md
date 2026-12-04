@@ -8234,3 +8234,50 @@ Most of this universe is long-dated "black swan" math/science prizes, sports coa
 
 ---
 
+
+## 2026-12-04
+
+### Market Scan — 3 Picks
+
+---
+
+**1. KXONIONACT-30JAN01-27JAN01 — Onion Futures Act Repealed?**
+- **Bid/Ask:** 0.00 / 0.01 | **Volume:** $4.96M
+- **Catalyst:** The Onion Futures Act (1958) has been a perennial deregulation talking point. As of late 2026, no credible legislative vehicle is moving this through Congress. The 119th Congress's reconciliation and farm bill activity has not included any provision to repeal it; commodity lobby attention remains on corn/soy, not onions. The ask at $0.01 is essentially noise-floor pricing.
+- **Fair Probability:** ~0.5% (market at ~0.5% ask). No edge — market is already at the floor. **Skip.**
+
+Revised: This one is correctly priced near zero. Moving on.
+
+---
+
+**1. KXTAIWANLVL4-27JAN01 — US Level 4 Travel Advisory for Taiwan**
+- **Bid/Ask:** 0.008 / 0.023 | **Days:** 27.6
+- **Catalyst:** State Dept travel advisories for Taiwan have remained at Level 2 throughout 2025–2026 despite elevated cross-strait rhetoric. No PLA military exercise escalation has been reported in Nov–Dec 2026 at a scale that would trigger Level 4 ("Do Not Travel"). Level 4 issuances are historically rare and require active conflict or imminent threat. The current ask of $0.023 implies ~2.3% probability — still likely too high given the base rate of Level 4 issuances for Taiwan (effectively zero historically).
+- **Fair Probability:** ~0.5–1%
+- **Edge:** ~1.3–1.8 cents on the ask. **Sell/fade the ask if you can get filled at mid (~$0.015).**
+- **Confidence:** Medium. Spread is wide; execution risk is real on a $50–100 bot.
+- **Suggested bet:** $50 NO at ~$0.015 mid.
+
+---
+
+**2. KXMAMDANIOUT-26AUG-27JAN01 — Zohran Mamdani Out as NYC Mayor?**
+- **Bid/Ask:** 0.00 / 0.02 | **Days:** 27.6
+- **Catalyst:** Mamdani took office January 2026 and has faced policy opposition but zero credible resignation/removal reporting as of December 2026. NYC mayors historically do not leave within their first year barring criminal indictment (see Adams precedent — but Adams was indicted, not Mamdani). Ask at $0.02 implies 2% probability of departure by Jan 2027 — that's slightly elevated given base rates and no known catalyst.
+- **Fair Probability:** ~0.3–0.5%
+- **Edge:** ~1.5 cents fade on the ask.
+- **Confidence:** Low — thin volume ($16K), wide spread makes fill unlikely at fair value.
+
+---
+
+**3. No third pick.** The remaining markets (Millennium Prize problems, RSA factoring, FDA MDMA) are either correctly priced near-zero long shots or have no near-term news catalyst to create a dislocation. Sports markets are excluded per mandate.
+
+### Summary
+| Ticker | Direction | Entry | Fair Value | Edge |
+|---|---|---|---|---|
+| KXTAIWANLVL4 | NO (fade ask) | $0.015 | $0.008 | ~0.7¢ net |
+| KXMAMDANIOUT | NO (fade ask) | $0.010 | $0.004 | ~0.6¢ net |
+
+**Total deployment:** ~$75. Edge is thin; execution fills may not materialize.
+
+---
+

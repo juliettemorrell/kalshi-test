@@ -8281,3 +8281,50 @@ Revised: This one is correctly priced near zero. Moving on.
 
 ---
 
+
+## 2026-12-05
+
+### Market Review — Actionable Picks
+
+---
+
+**1. KXONIONACT-30JAN01-27JAN01 — Will the Onion Futures Act be repealed?**
+- **Bid/Ask:** 0.00 / 0.01 | **Volume:** $4.96M
+- **Catalyst:** The Commodity Futures Trading Modernization and related deregulation pushes under the current administration have not specifically targeted the 1958 Onion Futures Act. Despite broad deregulation rhetoric, there is no active bill in Congress to repeal this niche 68-year-old statute as of late 2026. The enormous volume ($4.96M) suggests this was a novelty/meme market that resolved or is effectively dead-weight trading.
+- **Fair probability:** ~1% (the ask is already 1 cent, so essentially no edge vs. the ask; bid=0 means you'd buy at 1¢)
+- **Verdict:** Skip — the ask at $0.01 leaves almost no edge even if fair value is 1%. Not actionable.
+
+---
+
+**2. KXNFLCOACHLEAVE-26AGLE-27JAN15 — When will Aaron Glenn leave New York Jets?**
+- Skipping per sports-game exclusion rationale (coaching market dominated by insider flow).
+
+---
+
+**3. KXMAMDANIOUT-26AUG-27JAN01 — Zohran Mamdani out as NYC Mayor?**
+- **Bid/Ask:** 0.00 / 0.02 | **Volume:** $16K
+- **Catalyst:** Mamdani won the NYC mayoral race in November 2025 and took office January 2026. As of December 2026 (~11 months into his term), there is no credible public reporting of resignation, removal, or recall proceedings. He is a first-term progressive mayor; ousting within year one would require extraordinary circumstances (criminal indictment, health crisis) — none reported.
+- **Fair probability:** <1%. Ask at 2¢ is already nearly double fair value.
+- **Verdict:** Skip — buying at 2¢ when fair value is <1¢ is negative expected value.
+
+---
+
+**4. KXWARSHOUT-26JUL-27JAN01 — Kevin Warsh out as Fed Chair?**
+- **Bid/Ask:** 0.01 / 0.02 | **Volume:** $2.46K
+- **Catalyst:** Warsh was confirmed as Fed Chair in 2026. As of December 2026, no credible reporting suggests he is departing before January 2027 (the resolution date). Fed Chair removals are extraordinarily rare and legally contested. Trump had friction with Powell but Warsh was Trump's own pick — relationship appears intact per public statements through late 2026.
+- **Fair probability:** ~1–2%. Ask at 2¢ implies 2% — essentially at fair value with no edge.
+- **Verdict:** Skip — no exploitable mispricing.
+
+---
+
+### Conclusion: **No Actionable Picks Today**
+
+The non-weather, non-sports liquid universe is dominated by:
+- Near-zero probability novelty markets already priced at floor (1–2¢ ask)
+- Math/science millennium-problem markets with no near-term catalysts
+- Sports coaching markets (excluded)
+
+Honest assessment: **deploy $0 today**. The bid/ask spreads on the few interesting markets eat any thin edge. Wait for a fresh catalyst cycle.
+
+---
+

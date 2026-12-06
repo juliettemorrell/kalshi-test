@@ -8328,3 +8328,45 @@ Honest assessment: **deploy $0 today**. The bid/ask spreads on the few interesti
 
 ---
 
+
+## 2026-12-06
+
+### Market Scan — Non-Weather, Catalyst-Driven
+
+**Universe review:** Most markets here are either long-dated unsolvable math problems (Millennium Prize), sports coach departures (sportsbook-dominated), or deeply illiquid curiosities. After filtering for real catalysts, I find **one credible pick and two weak maybes**.
+
+---
+
+### Pick 1: `KXFDAAPPROVE-MDMA-27JAN01` — FDA Approve MDMA for PTSD
+**Bid/Ask:** 0.01 / 0.02 | **Days:** 25.6d | **Vol:** $1,287
+
+**Catalyst:** MAPS Benefit Corporation's NDA was rejected by FDA in August 2024, citing deficiencies in trial design and data integrity. As of late 2026, no resubmission has been accepted or approved. The FDA's Complete Response Letter made a near-term approval window essentially zero — MAPS has been in lengthy back-and-forth with no PDUFA date set before January 2027.
+
+**Edge:** Fair value is ~1–2%. Ask at 0.02 is fair at best; there's no catalyst to push this higher. **This is a SELL/NO side confirmation** — do not buy YES. If you can sell NO contracts, the 0.01 bid vs. ~1-2% true probability is essentially at fair value. **No actionable edge here on the buy side.**
+
+---
+
+### Pick 2: `KXTAIWANLVL4-27JAN01` — US Level 4 Travel Advisory for Taiwan
+**Bid/Ask:** 0.007 / 0.02 | **Days:** 25.6d | **Vol:** $243,217
+
+**Catalyst:** Cross-strait tensions remain elevated in late 2026, but the State Department has maintained Taiwan at Level 2 ("Exercise Increased Caution") for years. A Level 4 ("Do Not Travel") requires near-wartime conditions. No credible military escalation signal exists in the news cycle as of early December 2026 that would trigger this in 25 days.
+
+**Edge:** Fair value is likely 1–2%. The **bid at 0.007 (0.7%)** is arguably slightly *below* fair value, making this a marginal NO-side overprice if you can sell at 0.02. Buying YES at 0.02 is unattractive. **Low confidence, skip.**
+
+---
+
+### Pick 3: `KXMAMDANIOUT-26AUG-27JAN01` — Zohran Mamdani out as NYC Mayor
+**Bid/Ask:** 0.00 / 0.02 | **Days:** 25.6d | **Vol:** $16,297
+
+**Catalyst:** Mamdani took office January 2026. No credible resignation/removal story is circulating. Zero bid reflects the market correctly pricing this as essentially impossible in the next 25 days. **No edge — market is correctly priced near zero.**
+
+---
+
+### Verdict: **No Actionable Buys Today**
+
+The liquid markets (Onion Futures Act, Taiwan L4, AGI) are either correctly priced near zero or have spreads that eat any edge. The coach-departure markets are sportsbook-dominated. Math conjecture markets are novelty traps.
+
+**Recommendation: Hold cash. No trades meeting the catalyst + mispricing bar for a $50–100 bot today.**
+
+---
+

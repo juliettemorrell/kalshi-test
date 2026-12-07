@@ -8370,3 +8370,55 @@ The liquid markets (Onion Futures Act, Taiwan L4, AGI) are either correctly pric
 
 ---
 
+
+## 2026-12-07
+
+**Date context:** December 7, 2026. NFL/NCAAF season mid-late, coaching carousel hasn't fully started yet.
+
+---
+
+### Market Scan Summary
+
+Most of this universe is either (a) near-zero probability long-shots on unsolvable math problems, (b) sports coaching churn where sportsbook arb dominates, or (c) deeply illiquid with wide spreads that eat any edge. After filtering:
+
+---
+
+### Pick 1: `KXWARSHOUT-26JUL-27JAN01` — Kevin Warsh out as Fed Chair?
+**Bid/Ask:** 0.01 / 0.07 | **Vol:** $3,743
+
+**Catalyst:** Warsh was confirmed as Fed Chair in early 2026 replacing Powell. As of late 2026, there is no credible public reporting of Trump seeking to remove him — Warsh has been broadly executing the administration's preferred monetary posture (gradual cuts, hawkish framing). The ask at 7¢ is overpriced for a ~25-day window where no removal mechanism is in motion. Fed chairs require cause for removal; Trump has not publicly attacked Warsh.
+
+**Fair probability:** ~2–3%. Ask is 7¢.
+**Edge:** ~4–5 cents selling the ask side (i.e., fade YES by buying NO if available, or avoid buying YES).
+**Action:** Do NOT buy YES. If NO is tradeable at ~93¢, buy NO.
+**Confidence:** Medium. Spread is wide; execution risk is real on a $50–100 position.
+
+---
+
+### Pick 2: `KXFDAAPPROVE-MDMA-27JAN01` — FDA approve MDMA for PTSD?
+**Bid/Ask:** 0.01 / 0.02 | **Vol:** $1,287
+
+**Catalyst:** MAPS/Lykos Therapeutics received a Complete Response Letter (CRL) from FDA in August 2024 rejecting MDMA-assisted therapy, citing trial design concerns and requiring a new Phase 3 trial. That trial cannot realistically complete by January 2027. The current HHS/FDA leadership has shown no reversal signals on this specific application. Market prices this at 1–2¢, which is approximately correct — but the ask at 2¢ is not a buy; fair value is closer to 1¢.
+
+**Action:** No trade — market is fairly priced at near-zero. Pass.
+
+---
+
+### Pick 3: `KXCHINAEUV-30-27JAN01` — Will China obtain an EUV machine?
+**Bid/Ask:** 0.02 / 0.07 | **Vol:** $970
+
+**Catalyst:** ASML export controls remain tightly enforced by Netherlands/US. No credible reporting as of late 2026 suggests China has obtained or is imminently receiving an EUV unit. The 7¢ ask is overpriced for a 25-day window with no known pathway. Fair value: ~2–3¢.
+
+**Action:** Fade YES (buy NO if available). Small size only given thin volume.
+**Edge:** ~4–5 cents.
+**Confidence:** Medium-low (liquidity is poor; $50 max).
+
+---
+
+### No-Trade Rationale for Remainder
+Math Millennium Problems, RSA factoring, P vs NP: correctly priced near zero. Onion Futures Act (bid=0, ask=1¢): no known Senate action. Coaching markets: sportsbook-dominated.
+
+**Capital allocation suggestion:** $50 on Warsh NO, $50 on China EUV NO — only if NO side is liquid.
+
+---
+

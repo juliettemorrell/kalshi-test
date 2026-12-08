@@ -8422,3 +8422,47 @@ Math Millennium Problems, RSA factoring, P vs NP: correctly priced near zero. On
 
 ---
 
+
+## 2026-12-08
+
+### Market Assessment
+
+**Universe is thin for catalyst-driven edge today.** Most liquid markets are either long-dated math/CS moonshots, sports coaching churn (sportsbook-dominated), or deeply illiquid. Working through the real stories:
+
+---
+
+### Pick 1: KXFDAAPPROVE-MDMA-27JAN01
+**"Will the FDA approve MDMA for PTSD?"**
+- **Bid/Ask:** 0.01 / 0.02 | **Vol:** $1,287
+- **Catalyst:** FDA rejected Lykos Therapeutics' MDMA-AT NDA in August 2024, issuing a Complete Response Letter and requesting a new Phase 3 trial. As of late 2026, no new trial has completed. The advisory committee voted against approval (9-2) citing functional unblinding and abuse potential concerns. No credible resubmission path exists before Jan 2027.
+- **Fair probability:** ~2–3% (a surprise emergency resubmission is not zero but requires completed trial data that doesn't exist)
+- **Edge:** Ask is 2¢. Fair value ~2¢. **No meaningful edge.** Pass at current price — it's roughly fair.
+
+---
+
+### Pick 2: KXNBACITYEXPAND-01JAN30-01JAN27
+**"When will Las Vegas receive a Pro Basketball expansion team?" (by Jan 2027)**
+- **Bid/Ask:** 0.52 / 0.60 | **Vol:** $789
+- **Catalyst:** NBA expansion to Las Vegas has been discussed for years. The NBA approved Las Vegas and Seattle as expansion targets in principle, but franchise fees (~$6B rumored), arena construction timelines, and CBA considerations mean an *inaugural season by Jan 2027* is essentially impossible — the team would need to already exist and be playing *now*. This resolves NO.
+- **Fair probability:** ~5–10% at most (only way YES is if "announced" language is loose and a team is already operational, which it is not)
+- **Wait** — this is the *by Jan 2027* bucket (ticker suffix `01JAN27`). Bid is 0.52. **This looks severely overpriced.**
+- **Edge:** Sell at 0.52 bid. Fair value ~8–12¢. Edge ≈ **40–44 cents.**
+- **Confidence: High** — no NBA Las Vegas team is playing games before January 2027. This requires current operation, not just announcement.
+- **Trade:** Sell YES (or buy NO) up to full position. At $50–100 bot sizing, sell ~$75 worth at 0.52.
+
+---
+
+### Pick 3: No third actionable pick
+
+Remaining markets are either: math conjectures (no catalyst), deeply illiquid (<$1K vol), sports coaching (retail edge near zero), or crypto/state rename novelty bets with no specific near-term catalyst I can cite honestly.
+
+---
+
+### Summary Table
+
+| Ticker | Direction | Edge | Confidence | Size |
+|---|---|---|---|---|
+| KXNBACITYEXPAND-01JAN30-01JAN27 | SELL YES | ~40¢ | High | $75 |
+
+---
+

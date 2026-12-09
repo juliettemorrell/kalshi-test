@@ -8466,3 +8466,50 @@ Remaining markets are either: math conjectures (no catalyst), deeply illiquid (<
 
 ---
 
+
+## 2026-12-09
+
+### Market Review — Non-Weather, Catalyst-Driven
+
+**Honest assessment:** Most of these markets are either long-dated moonshots (math conjectures, AGI, RSA factoring) with no near-term catalyst, or sports coaching markets where I lack edge over insiders. Three merit attention:
+
+---
+
+### Pick 1: KXONIONACT-30JAN01-27JAN01 — Will the Onion Futures Act be repealed?
+**Bid/Ask:** 0.00 / 0.01 | **Vol:** $4.96M | **Settles:** ~Jan 1, 2027
+
+**Catalyst:** The Onion Futures Act repeal has been a minor libertarian/ag-deregulation talking point, but there is **zero active legislative vehicle** moving through Congress as of December 2026. No committee markup, no sponsor momentum, no floor scheduling in the lame-duck or new session. The ask at $0.01 (1%) is already priced as a near-impossibility.
+
+**Call:** This is fairly priced or even slightly *over* 1%. **No edge — pass.** The volume here is likely novelty/entertainment trading, not an exploitable mismatch.
+
+---
+
+### Pick 2: KXWARSHOUT-26JUL-27JAN01 — Kevin Warsh out as Fed Chair?
+**Bid/Ask:** 0.01 / 0.05 | **Vol:** $3,743 | **Settles:** ~Jan 1, 2027
+
+**Catalyst:** Warsh was appointed Fed Chair after Powell's term ended. As of December 2026, there is **no credible reporting** of Warsh being removed or resigning within the next ~23 days. Fed Chair removal requires extraordinary circumstances (presidential firing fight or resignation). The ask at 5¢ seems high for a ~3-week window with no news catalyst suggesting departure. Fair value closer to 1–2%.
+
+**Trade:** **Sell NO (i.e., fade the YES ask)** — but Kalshi retail mechanics make selling difficult at small size. If you can sell YES at 5¢, edge is ~3¢. **Confidence: Medium.** Small size only ($20–30 max given thin $3.7K volume; slippage risk is real).
+
+---
+
+### Pick 3: KXFDAAPPROVE-MDMA-27JAN01 — Will FDA approve MDMA for PTSD?
+**Bid/Ask:** 0.01 / 0.02 | **Vol:** $1,287 | **Settles:** ~Jan 1, 2027
+
+**Catalyst:** FDA issued a **Complete Response Letter rejecting MDMA-assisted therapy (Lykos Therapeutics)** in August 2024. Resubmission requires a new Phase 3 trial, which takes years. No resubmission has been accepted as of late 2026 per public FDA dockets. Approval by Jan 1, 2027 (23 days away) is essentially zero.
+
+**Call:** Ask at 2¢ is *still* 2x fair value (~0–1%). **Sell YES at 2¢ if possible.** Edge ~1–2¢. **Confidence: High** on direction, but volume ($1.3K) means max bet $15–20 before moving the market.
+
+---
+
+### Summary Table
+
+| Ticker | Direction | Edge Est. | Confidence | Max Size |
+|---|---|---|---|---|
+| KXWARSHOUT | Sell YES | ~3¢ | Medium | $25 |
+| KXFDAAPPROVE-MDMA | Sell YES | ~1-2¢ | High | $20 |
+
+*No third actionable pick — remaining markets lack near-term catalysts or have sportsbook-dominated pricing.*
+
+---
+

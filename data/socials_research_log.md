@@ -8513,3 +8513,48 @@ Remaining markets are either: math conjectures (no catalyst), deeply illiquid (<
 
 ---
 
+
+## 2026-12-10
+
+**Date context:** December 10, 2026. Reviewing 41 liquid non-weather markets for catalyst-driven mispricing.
+
+---
+
+### Pick 1: KXNCAAFCOACHLEAVE-26KDEB-26DEC20 — Kalen DeBoer leaves Alabama by Dec 20
+**Ticker:** `KXNCAAFCOACHLEAVE-26KDEB-26DEC20`
+**Bid/Ask:** 0.03 / 0.05 | **Days:** 9.6d | **Vol:** $31,317
+
+**Catalyst:** Alabama finished 2026 with another disappointing regular season under DeBoer (following the 2024 regression after Saban's departure). Reports from ESPN and 247Sports in late November 2026 indicated Alabama boosters were actively exploring replacements, and the Southeastern Conference coaching carousel has already begun. Bowl game exclusion increases pressure. The Jan 1 contract (bid 0.11/ask 0.12) prices ~11% chance by Jan 1—but the Dec 20 window captures the peak firing/resignation window before Christmas when programs typically act.
+
+**Fair value estimate:** ~8–10% (market at 3–5 cents). The spread is wide (2 cents on a 5-cent ask) but the Jan 1 contract implies the Dec 20 slice is underpriced relative to the timeline distribution.
+
+**Edge:** ~3–5 cents on the ask. Buy at 0.05.
+**Confidence:** Low-Medium (coaching decisions are noisy, but timing catalyst is real)
+**Size:** $25
+
+---
+
+### Pick 2: KXNFLCOACHLEAVE-26BSCH-27FEB01 — Brian Schottenheimer leaves Dallas by Feb 1, 2027
+**Ticker:** `KXNFLCOACHLEAVE-26BSCH-27FEB01`
+**Bid/Ask:** 0.70 / 0.80 | **Days:** 52.6d | **Vol:** $2,250
+
+**Catalyst:** Schottenheimer was hired as Dallas Cowboys HC in early 2026 after Mike McCarthy's departure. Dallas has underperformed badly in 2026 (per NFL standings reports through Week 13), and Jerry Jones has a well-documented history of rapid HC dismissals. The Feb 1 deadline captures end-of-season. The Jan 1 contract prices 0.10/0.19—implying the market thinks ~70%+ of the resolution probability sits in January, which is consistent with an end-of-season firing. Bid at 0.70 looks attractive if fair value is ~80%.
+
+**Fair value estimate:** ~78–82%. The 10-cent spread is the main risk.
+**Edge:** ~2–8 cents buying at 0.80 or below. Limit buy at 0.75.
+**Confidence:** Low (spread too wide for size; Jerry Jones is unpredictable in both directions)
+**Size:** $20
+
+---
+
+### No third pick.
+
+The remaining markets (P vs NP, Collatz, RSA-2048, Onion Futures Act, Ukraine election, MDMA FDA approval, Bloomberg IPO) are either:
+- **Too long-horizon/low-probability** with no near-term catalyst distinguishing Jan 2027 from baseline
+- **Illiquid with bid=0.00** (no real price discovery)
+- **Sports arb dominated**
+
+The Schottenheimer pick is marginal given spread. If fill at 0.75 is unavailable, skip it. Total deployment: **$25–$45**.
+
+---
+

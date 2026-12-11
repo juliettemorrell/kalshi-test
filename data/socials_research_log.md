@@ -8558,3 +8558,50 @@ The Schottenheimer pick is marginal given spread. If fill at 0.75 is unavailable
 
 ---
 
+
+## 2026-12-11
+
+**Honest assessment: 1 actionable pick, 2 passes with explanation.**
+
+---
+
+### Pick 1: KXNFLCOACHLEAVE-26BSCH-27JAN01 — Brian Schottenheimer leaves Dallas by Jan 1
+**Bid/Ask: 0.13 / 0.21 | Vol: $900**
+
+**Catalyst:** Brian Schottenheimer was hired as Cowboys HC in early 2026 after Mike McCarthy's exit. The Cowboys finished 2026 with a poor record (~6-10 range per available reporting), and Jerry Jones has a well-documented history of making coaching changes immediately after disappointing seasons. The NFL coaching carousel accelerates in January; Schottenheimer has no prior HC track record and Jones is notoriously impatient. The 27JAN01 contract (resolves Jan 1) means this captures any announcement *before* the season officially ends — which actually makes YES less likely since firings typically come post-season.
+
+**Re-evaluation:** The Jan 1 resolution date is *before* the NFL regular season ends (Jan 4, 2027). Mid-season firings of first-year HCs are rare. Fair value is probably ~8-12%, not 13-21%. **This is a NO lean** — bid side (sell YES or buy NO if available). Edge: ~5-8 cents buying NO at implied ~17% midpoint vs. fair ~10%.
+
+- **Action:** Buy NO (or pass if only YES available at ask)
+- **Confidence: Medium**
+- **Size: $30**
+
+---
+
+### Pass: KXNCAAFCOACHLEAVE-26BBEL (Belichick/UNC markets)
+The 27FEB01 contract (bid 0.27/ask 0.31) is interesting — Belichick's UNC tenure was rocky and buyout rumors exist — but the spread is wide (4 cents on a ~$30 position = too much friction) and I lack a specific Dec 2026 catalyst pin. No trade.
+
+---
+
+### Pass: KXWARSHOUT-26JUL-27JAN01 — Kevin Warsh out as Fed Chair
+**Bid/Ask: 0.01 / 0.04**
+
+Warsh was appointed Fed Chair in mid-2026. No confirmed public reporting as of Dec 11, 2026 suggests imminent removal. Trump historically avoids removing Fed chairs he appointed (legal/market risk). Fair value ~1-2%, ask is 4¢. Slight NO edge but volume ($4,450) and spread make this not worth the friction for a $50-100 bot.
+
+---
+
+### Pass: Everything else
+- Math millennium problems (P vs NP, Collatz, etc.): structurally mispriced but zero near-term catalyst; these are liquidity traps.
+- Taiwan Level 4 advisory: geopolitically dormant right now; no specific Dec 2026 escalation trigger identified.
+- AGI by Q4 2026: already at close of period, ask 2¢ — probably fair or slightly rich.
+
+---
+
+**Summary table:**
+
+| Ticker | Action | Size | Confidence |
+|--------|--------|------|------------|
+| KXNFLCOACHLEAVE-26BSCH-27JAN01 | Buy NO ~17¢ implied | $30 | Medium |
+
+---
+

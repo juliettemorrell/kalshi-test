@@ -8605,3 +8605,49 @@ Warsh was appointed Fed Chair in mid-2026. No confirmed public reporting as of D
 
 ---
 
+
+## 2026-12-12
+
+### Market Scan — Non-Weather, Catalyst-Driven
+
+**Universe assessment:** Most markets here are either long-shot math/science prizes (P vs NP, Collatz, etc.) that are correctly priced near zero, or sports coaching tenure markets where I lack a real edge. Three markets warrant closer examination.
+
+---
+
+### Pick 1: KXNFLCOACHLEAVE-26BSCH-27FEB01 — Brian Schottenheimer leaves Dallas Cowboys
+**Bid/Ask:** 0.69 / 0.77 | **Days:** 50.6d | **Vol:** $2,266
+
+**Catalyst:** Brian Schottenheimer was hired as Cowboys head coach in early 2026 after Mike McCarthy's departure. As of December 2026, Dallas is mid-season and there is no credible reporting of imminent firing. A 69–77¢ market implies ~73% probability he's gone by February 2027. That's extremely aggressive for a first-year HC with no confirmed public pressure campaign from Jerry Jones at this moment. First-year coaches almost never get fired mid-contract without a public blowup.
+
+**Edge:** Fair value closer to 35–45% (he finishes year 1). Bid side at 69¢ looks heavily overpriced. **Sell/No at 69¢, fair ~40¢. Edge ~29 cents.**
+
+**Confidence:** Medium (Jerry Jones is unpredictable; but firing a first-year coach before Feb is historically rare without a catastrophic collapse on record).
+
+---
+
+### Pick 2: KXNBACITYEXPAND-01JAN30-01FEB27 — Las Vegas NBA expansion team announced by Feb 2027
+**Bid/Ask:** 0.62 / 0.70 | **Days:** 50.6d | **Vol:** $3,071
+
+**Catalyst:** The NBA's expansion process for Las Vegas has been publicly discussed, but the league has consistently signaled a **2028–2030 timeline** for new franchises to begin play. An *announcement* by February 2027 is a narrower question — however, the NBA Board of Governors did hold expansion discussions in late 2026, and commissioner Silver indicated formal votes were approaching. If a formal franchise award vote happens at the December 2026 or January 2027 BOG meeting (reported as possible), 62¢ bid may actually be **fair to slightly cheap.**
+
+**This one I'm passing on** — too uncertain on exact BOG meeting timing, don't want to fight the tape at 62–70¢ range without cleaner news peg.
+
+---
+
+### Pick 3: KXWARSHOUT-26JUL-27JAN01 — Kevin Warsh out as Fed Chair by Jan 2027
+**Bid/Ask:** 0.01 / 0.04 | **Days:** 19.6d | **Vol:** $4,450
+
+**Catalyst:** No credible reporting exists of Warsh being removed. He was confirmed and there is no public Trump–Warsh rift documented as of this date. At 1–4¢ this is correctly priced near zero. **Pass.**
+
+---
+
+### Summary Table
+
+| Ticker | Direction | Fair Value | Bid | Edge | Confidence |
+|---|---|---|---|---|---|
+| KXNFLCOACHLEAVE-26BSCH-27FEB01 | **Sell No @ 69¢** | ~40¢ | 0.69 | ~29¢ | Medium |
+
+**Actionable:** 1 pick. Allocate $50–75 selling the "Yes" (buying No) on Schottenheimer departure. Max loss bounded, edge is real if Jerry Jones doesn't do something erratic.
+
+---
+

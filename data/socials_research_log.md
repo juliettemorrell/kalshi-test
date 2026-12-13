@@ -8651,3 +8651,56 @@ Warsh was appointed Fed Chair in mid-2026. No confirmed public reporting as of D
 
 ---
 
+
+## 2026-12-13
+
+### Market Review
+
+**Date context:** December 13, 2026. Reviewing the 44 liquid non-weather markets for catalyst-driven mispricings.
+
+---
+
+### Pick 1: KXWARSHOUT-26JUL-27JAN01 — Kevin Warsh out as Fed Chair?
+**Bid/Ask:** 0.01 / 0.04 | **Category:** Politics | **Days:** 18.6d
+
+**Catalyst:** Kevin Warsh was confirmed as Fed Chair in early 2026 after Powell's term ended. As of December 2026, there is no credible reporting of Trump moving to remove or replace Warsh within a ~19-day window. Warsh is a Trump ally and his removal before January 1 would require an extraordinary political rupture with no current evidence. The ask of 4¢ implies ~4% probability of departure by Jan 1 — this is significantly overpriced for a sitting Fed Chair with no known firing catalyst.
+
+**Fair probability:** ~0.5–1%. **Edge:** ~3¢ on the NO side.
+**Action:** Sell YES at 1¢ (or buy NO). Small size ~$20.
+**Confidence:** Medium.
+
+---
+
+### Pick 2: KXFDAAPPROVE-MDMA-27JAN01 — FDA Approve MDMA for PTSD?
+**Bid/Ask:** 0.01 / 0.02 | **Category:** Science/Tech | **Days:** 18.6d
+
+**Catalyst:** The FDA rejected MDMA-assisted therapy (Lykos/MAPS application) in August 2024, requesting additional Phase 3 trials. As of late 2026, no new NDA resubmission has completed the required additional trials — the timeline for new trials alone runs years. There is zero plausible path to FDA approval by January 1, 2027. The ask of 2¢ is still overpriced; fair value is essentially 0.
+
+**Fair probability:** <0.1%. **Edge:** ~1.5–2¢ on the NO side.
+**Action:** Sell YES / buy NO at ask. Small size ~$15.
+**Confidence:** High (scientific/regulatory timeline is deterministic here).
+
+---
+
+### Pick 3: KXTAIWANLVL4-27JAN01 — US Issue Level 4 Travel Advisory for Taiwan?
+**Bid/Ask:** 0.005 / 0.04 | **Category:** Politics | **Days:** 18.6d
+
+**Catalyst:** Taiwan's current US travel advisory sits at Level 1-2. A Level 4 ("Do Not Travel") requires active armed conflict or imminent invasion-level threat. Cross-strait relations in late 2026 remain tense but no military action is underway. The ask of 4¢ implies ~4% probability in 19 days — wildly high absent any naval/military catalyst in current news. The bid at 0.5¢ confirms thin genuine demand for YES.
+
+**Fair probability:** ~0.3–0.5%. **Edge:** ~3–3.5¢ on NO.
+**Action:** Sell YES at market. Size ~$20.
+**Confidence:** Medium (geopolitical tail risk is real but 19-day window is very short).
+
+---
+
+### Summary Table
+| Pick | Side | Size | Edge Est. | Confidence |
+|------|------|------|-----------|------------|
+| Warsh out | NO | $20 | ~3¢ | Medium |
+| MDMA FDA | NO | $15 | ~2¢ | High |
+| Taiwan Lvl4 | NO | $20 | ~3¢ | Medium |
+
+**Total deployed:** ~$55
+
+---
+

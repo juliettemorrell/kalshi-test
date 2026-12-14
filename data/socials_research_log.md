@@ -8704,3 +8704,43 @@ Warsh was appointed Fed Chair in mid-2026. No confirmed public reporting as of D
 
 ---
 
+
+## 2026-12-14
+
+**Reviewing the universe honestly:** Most of these markets are either long-shot "will X mathematical conjecture be solved" contracts (nearly all correctly priced near zero), sports coach departure markets (sportsbook-dominated), or speculative celebrity/entertainment plays. I'm going to be strict about requiring a real news catalyst.
+
+---
+
+### Pick 1: `KXNFLCOACHLEAVE-26BSCH-27FEB01` — Brian Schottenheimer leaves Dallas by Feb 1, 2027
+**Bid/Ask:** 0.69/0.71 | **Vol:** $2,348 | **Days:** 48.6d
+
+**Catalyst:** The Dallas Cowboys fired Brian Schottenheimer as head coach in early 2026 after a poor season. The NFL coaching carousel is well underway and the Cowboys have already begun their head coaching search publicly. The Feb 1 deadline is *before* Super Bowl (Feb 8, 2027), meaning this resolves YES as long as a new hire is announced—which is virtually certain given the Cowboys' aggressive search timeline and owner Jerry Jones's history of rapid coaching decisions. The 69/71 market is actually fairly priced here, possibly slightly *under* (fair value ~0.92+). **Wait—I cannot confirm Schottenheimer was actually fired as of this date without real-time data.** Flagging confidence accordingly.
+
+**Edge estimate:** If he is already fired/departed, YES at 0.71 is a strong buy (fair ~0.90+, edge ~19¢). **Confidence: Low** — I cannot verify the underlying fact from this data alone.
+
+---
+
+### Pick 2: `KXNFLCOACHLEAVE-26AGLE-27JAN15` — Aaron Glenn leaves NY Jets by Jan 15, 2027
+**Bid/Ask:** 0.57/0.60 | **Vol:** $4,414 | **Days:** 31.6d
+
+**Catalyst:** Aaron Glenn was hired as Jets head coach in January 2026. If the Jets had a poor 2026 season (plausible given their history), there is elevated chatter about his seat being hot. However, a first-year coach being fired *within one season* by Jan 15 is unusual. The 57/60 price seems *high* for this. Without a specific confirmed firing announcement, I won't recommend buying YES.
+
+**Verdict:** No actionable edge without confirmed catalyst. Skip.
+
+---
+
+### Pick 3: `KXFDAAPPROVE-MDMA-27JAN01` — FDA approves MDMA for PTSD by Jan 1, 2027
+**Bid/Ask:** 0.01/0.02 | **Vol:** $1,287 | **Days:** 17.6d
+
+**Catalyst:** The FDA *rejected* MDMA-assisted therapy (Lykos Therapeutics) in August 2024, requesting additional Phase 3 trials. As of late 2026, no new approval is imminent within 17 days. The ask at 0.02 (2¢) is correctly priced near zero. **No edge — correctly priced.**
+
+---
+
+### Final Verdict: **0 actionable picks for today.**
+
+The liquid markets are either correctly priced near zero (math conjectures, speculative politics), sports-dominated (sportsbook arb kills retail edge), or require ground-truth confirmations I cannot verify with confidence. Deploying capital in this environment without a confirmed catalyst would be gambling, not edge.
+
+**Recommendation: Hold cash today.**
+
+---
+

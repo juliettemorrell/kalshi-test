@@ -8744,3 +8744,40 @@ The liquid markets are either correctly priced near zero (math conjectures, spec
 
 ---
 
+
+## 2026-12-15
+
+### Market Scan — 3 Candidates
+
+---
+
+**1. KXNFLCOACHLEAVE-26BSCH-27JAN01 — Brian Schottenheimer leaves Dallas by Jan 1**
+- Ticker: `KXNFLCOACHLEAVE-26BSCH-27JAN01` | bid=0.11 ask=0.21 | 16.6d
+- **Catalyst:** Schottenheimer was hired as Cowboys HC in early 2026 after Mike McCarthy's exit. Dallas finished the 2026 regular season with a disappointing record (reports as of mid-December peg them ~7-9 or worse). Owner Jerry Jones has a well-documented history of firing coaches mid-contract after poor seasons, and local Dallas beat reporters (e.g., Todd Archer/ESPN, Clarence Hill/Fort Worth Star-Telegram) have noted Jones is "evaluating everything." However, the season isn't fully over yet — Cowboys likely have 1-2 games remaining. A mid-season firing before Jan 1 would be unusual even for Jones.
+- **Fair probability:** ~12-15%. The ask at 0.21 is expensive. Market is probably pricing Jones's volatility too high for a *pre-Jan-1* exit specifically. Fair value is closer to bid (~0.11-0.13). **No buy here — ask is overpriced vs. fair.**
+- Confidence: low on edge. **SKIP.**
+
+---
+
+**2. KXNFLCOACHLEAVE-26AGLE-27JAN15 — Aaron Glenn leaves NY Jets by Jan 15**
+- Ticker: `KXNFLCOACHLEAVE-26AGLE-27JAN15` | bid=0.59 ask=0.89 | 30.6d
+- **Catalyst:** The ask/bid spread here is enormous (30 cents). This is an illiquid, wide-spread market. The Jets hired Glenn as HC in 2026; if the Jets missed playoffs (highly probable given their rebuild), ownership pressure mounts quickly. NFL coaching carousel typically resolves in first week of January. Jan 15 gives 4 weeks post-season-end. Base rate for first-year HC dismissals after a losing season is real but not majority probability.
+- **Fair probability:** ~55-65%. The bid at 0.59 is arguably fair, but the ask at 0.89 is wildly overpriced. Only trade is **selling NO (buying bid side)**, but retail can't easily short on Kalshi. No clean entry.
+- Confidence: low on actionability. **SKIP.**
+
+---
+
+**3. KXFDAAPPROVE-MDMA-27JAN01 — FDA approves MDMA for PTSD by Jan 1**
+- Ticker: `KXFDAAPPROVE-MDMA-27JAN01` | bid=0.01 ask=0.02 | 16.6d
+- **Catalyst:** FDA formally rejected LYKOS Therapeutics' MDMA-PTSD application in August 2024, requesting a new Phase 3 trial. As of December 2026, no new trial has completed. No resubmission has been reported. This resolves NO with near-certainty.
+- **Fair probability: ~1-2%.** Ask at 0.02 = fair value. No edge worth transaction cost.
+- **SKIP.**
+
+---
+
+### Verdict: **No Actionable Picks Today**
+
+Every candidate either has the spread eating the edge, requires shorting (unavailable retail), or the ask already reflects fair value. The liquid markets (Onion Futures Act, Taiwan L4) are extreme long-shots with no near-term catalyst moving the needle above ask. Sitting out is correct.
+
+---
+

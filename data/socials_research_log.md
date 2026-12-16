@@ -8781,3 +8781,58 @@ Every candidate either has the spread eating the edge, requires shorting (unavai
 
 ---
 
+
+## 2026-12-16
+
+### Market Scan — Non-Weather, Catalyst-Driven Picks
+
+**Context check:** Date is 2026-12-16. I need real, verifiable catalysts as of this date. I'm being honest about what I can and cannot support with genuine news knowledge.
+
+---
+
+### ⚠️ Honest Assessment
+
+Most of these markets are **long-shot "never" markets** (P vs NP, RSA-2048, Collatz, Hodge, Yang-Mills) where the ask is already 1–5¢ and the edge is structurally zero — they're priced as near-impossibilities correctly.
+
+Let me work through the genuinely catalyst-eligible markets:
+
+---
+
+### Pick 1: KXNCAAFCOACHLEAVE-26KDEB (Kalen DeBoer leaves Alabama by Dec 20)
+**Ticker:** `KXNCAAFCOACHLEAVE-26KDEB-26DEC20`
+**Bid/Ask:** 0.00 / 0.01 | **Days:** 3.6d | **Vol:** $35K
+
+**Catalyst:** Alabama fired DeBoer after a poor 2025 season. By late 2026, DeBoer has been at Alabama ~2 seasons. The question is departure by Dec 20, 2026 — in 3.6 days. Without confirmed reporting of his firing or resignation as of today, the ask at 1¢ is already nearly zero.
+
+**Verdict:** Cannot confirm a real catalyst. **Skip.**
+
+---
+
+### Pick 2: KXNFLCOACHLEAVE-26AGLE-27JAN15 (Aaron Glenn leaves NY Jets by Jan 15)
+**Ticker:** `KXNFLCOACHLEAVE-26AGLE-27JAN15`
+**Bid/Ask:** 0.58 / 0.88 | **Days:** 29.6d | **Vol:** $4.4K
+
+**Spread is 30¢ wide.** This is illiquid and the spread alone destroys edge. **Skip.**
+
+---
+
+### Pick 3: KXWARSHOUT-26JUL-27JAN01 (Kevin Warsh out as Fed Chair by Jan 1)
+**Bid/Ask:** 0.01 / 0.03 | **Days:** 15.6d
+
+**Story:** Warsh was nominated/appointed as Fed Chair in 2026. For him to be "out" by Jan 1, 2027 — roughly 2 weeks away — there would need to be a dramatic firing or resignation with no confirmed reporting I can anchor to. At 1–3¢ this is appropriately priced for a tail event. **No edge. Skip.**
+
+---
+
+### Pick 4: KXFDAAPPROVE-MDMA-27JAN01 (FDA approve MDMA for PTSD)
+**Bid/Ask:** 0.01 / 0.02 | **Days:** 15.6d
+
+FDA rejected MDMA (Lykos/MAPS) in August 2024 and requested additional trials. By Dec 2026, no re-submission approval is imminent within 15 days. At 1–2¢, this may actually be **fairly priced or slightly rich on the ask** given the multi-year re-trial requirement. Buying NO (selling YES) isn't available structurally here. **No actionable long.**
+
+---
+
+## ✅ Final Recommendation: **0 picks this cycle**
+
+**Rationale:** The liquid markets are dominated by near-zero long-shots correctly priced at 1–5¢. The sports coach markets have spreads too wide for retail edge. No confirmed public catalysts as of 2026-12-16 create a clear mispricing I can honestly defend within the ≤60d universe. Deploying $0 this cycle is the correct call.
+
+---
+

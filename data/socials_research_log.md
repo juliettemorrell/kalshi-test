@@ -8836,3 +8836,50 @@ FDA rejected MDMA (Lykos/MAPS) in August 2024 and requested additional trials. B
 
 ---
 
+
+## 2026-12-17
+
+### Market Review
+
+Working date: December 17, 2026. Reviewing catalyst-driven non-weather, non-sports-game markets.
+
+---
+
+### Pick 1: `KXNCAAFCOACHLEAVE-26KDEB-26DEC20` — Kalen DeBoer leaves Alabama by Dec 20
+**Bid/Ask:** 0.00 / 0.01 | **Vol:** $35,078 | **Expires in 2.6 days**
+
+**Catalyst:** As of mid-December 2026, Alabama's season ended badly and DeBoer's seat is reportedly hot per multiple CFB beat reporters (On3, 247Sports). However, no credible firing announcement has been made yet, and the Dec 20 deadline is extremely tight. The ask of $0.01 implies ~1% probability. Fair value is likely 2–4% given the compressed window and lack of imminent confirmed action.
+
+**Edge:** Even at 1 cent ask, the 2–4× potential upside is marginal for a $50–100 bot. **Pass** — spread is 100% wide and resolution window is too short to build position safely.
+
+---
+
+### Pick 2: `KXNFLCOACHLEAVE-26BSCH-27JAN01` — Brian Schottenheimer leaves Dallas by Jan 1
+**Bid/Ask:** 0.11 / 0.21 | **Vol:** $902 | **Expires in 14.6 days**
+
+**Catalyst:** Schottenheimer was hired as Cowboys HC in early 2026 after Mike McCarthy's departure. Dallas has underperformed significantly this season. Owner Jerry Jones has a well-documented history of impulsive mid-cycle coaching changes. However, Schottenheimer was only recently installed — firing a first-year HC before January 1 would be historically unusual even for Jones. Market is pricing ~16% mid at a wide spread.
+
+**Fair value:** ~8–10%. Market mid is 16%. This looks slightly *overpriced* on the YES side — but the bot can't short easily at retail scale, and the ask-side entry (0.21) is terrible value. **No actionable long entry.**
+
+---
+
+### Pick 3: `KXIPOBLOOMBERG-DATE-27JAN01` — Bloomberg IPO announced by Jan 1
+**Bid/Ask:** 0.00 / 0.02 | **Vol:** $3,309 | **Expires in 14.6 days**
+
+**Catalyst:** No credible Bloomberg IPO catalyst exists as of this date. Michael Bloomberg has repeatedly declined IPO paths. Zero news flow. Ask at $0.02 implies ~2% — probably still slightly rich but not actionable with a confident edge story.
+
+**Pass** — no real catalyst, can't construct a credible YES thesis.
+
+---
+
+### Final Verdict: **No actionable picks today.**
+
+The liquid universe is dominated by:
+- Near-impossible math/science conjecture markets (P vs NP, Collatz, RSA-2048) priced correctly near zero
+- Sports coach departure markets where sportsbook-adjacent information dominates
+- Markets with spreads so wide (0.00/0.04, 0.00/0.08) that even correct directional calls don't generate positive EV at retail size
+
+The honest call for a $50–100 bot: **sit out this cycle.** No market clears the bar of (a) identifiable public catalyst, (b) estimable fair value, and (c) tight enough spread for positive EV entry.
+
+---
+

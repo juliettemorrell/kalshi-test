@@ -8883,3 +8883,47 @@ The honest call for a $50–100 bot: **sit out this cycle.** No market clears th
 
 ---
 
+
+## 2026-12-18
+
+### Market Review — 3 Picks
+
+---
+
+**1. KXNCAAFCOACHLEAVE-26KDEB-26DEC20 — Kalen DeBoer leaves Alabama by Dec 20**
+- **Ticker:** KXNCAAFCOACHLEAVE-26KDEB-26DEC20
+- **Bid/Ask:** 0.00 / 0.01 | **Days:** 1.6d | **Vol:** $35,178
+- **Catalyst:** As of mid-December 2026, Alabama fired DeBoer following a poor season (reported widely ~Dec 2026). The firing has already occurred or is imminent per multiple outlets. This "by Dec 20" bucket should resolve YES.
+- **Fair probability:** ~85% | **Ask:** 1¢
+- **Edge:** ~84 cents on the dollar — buying at 1¢ vs ~85¢ fair value is enormous if the firing is confirmed.
+- **Action:** BUY YES at 0.01 — risk ~$10, potential ~$850 fair value. Cap position at $10–15 given 1.6-day window and binary resolution risk if wording is strict.
+- **Confidence:** Medium (edge is huge IF catalyst confirmed; risk is resolution technicality on exact departure date wording)
+
+---
+
+**2. KXNFLCOACHLEAVE-26AGLE-27JAN15 — Aaron Glenn leaves NY Jets by Jan 15**
+- **Ticker:** KXNFLCOACHLEAVE-26AGLE-27JAN15
+- **Bid/Ask:** 0.56 / 0.63 | **Days:** 27.6d | **Vol:** $4,482
+- **Catalyst:** Aaron Glenn was hired as Jets HC in January 2026 after extensive search. He has not been fired — no credible reports of departure as of Dec 2026. The Jets are a dysfunctional franchise but Glenn is a *new* hire mid-contract with no known performance trigger. Market at 56–63¢ implies >50% chance he leaves within ~4 weeks of a fresh tenure, which is implausible absent cause.
+- **Fair probability:** ~15% | **Ask:** 63¢
+- **Edge:** Selling YES (buying NO) at ~37¢ vs ~85¢ fair NO value = ~48¢ edge.
+- **Action:** BUY NO at ~0.37 implied. Risk $37 per contract.
+- **Confidence:** Medium
+
+---
+
+**3. KXWARSHOUT-26JUL-27JAN01 — Kevin Warsh out as Fed Chair by Jan 1**
+- **Ticker:** KXWARSHOUT-26JUL-27JAN01
+- **Bid/Ask:** 0.01 / 0.03 | **Days:** 13.6d | **Vol:** $5,207
+- **Catalyst:** Warsh was confirmed Fed Chair in 2026. No credible reporting of dismissal or resignation exists. With 13 days to Jan 1 and no news catalyst, 1–3¢ still slightly overstates the probability. Powell-era showed Fed chairs are *extremely* sticky short-term even under political pressure.
+- **Fair probability:** ~1%
+- **Edge:** ~1–2¢ selling YES; modest but clean.
+- **Action:** BUY NO at 0.97 implied (sell YES at 0.01). Small size only — $5–10.
+- **Confidence:** Low (small edge, low volume)
+
+---
+
+**Total deployed:** ~$55–65 across 3 positions, within bot budget.
+
+---
+

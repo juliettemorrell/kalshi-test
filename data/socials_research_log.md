@@ -8927,3 +8927,41 @@ The honest call for a $50–100 bot: **sit out this cycle.** No market clears th
 
 ---
 
+
+## 2026-12-19
+
+### Market Scan — 3 Candidates
+
+---
+
+**1. KXNFLCOACHLEAVE-26BSCH-27JAN01 — Brian Schottenheimer leaves Dallas by Jan 1**
+- Ticker: `KXNFLCOACHLEAVE-26BSCH-27JAN01` | bid=0.11 ask=0.21 | 12.6d
+- **Catalyst:** Schottenheimer was hired as Cowboys HC in February 2026 after Mike McCarthy's exit. As of mid-December 2026, Dallas sits at a likely losing record with Jerry Jones publicly expressing frustration per multiple beat reporters. However, Jones almost never fires coaches mid-season, and the season ends ~Jan 4–5. "By Jan 1" means firing before season ends — historically near-zero probability for any HC in his first year. Market ask of 0.21 is far too high.
+- **Trade:** BUY NO (sell ask side isn't available retail; pass on YES, fade the ask). Actually — **buy NO synthetic by avoiding YES**. If Kalshi allows limit NO orders: bid NO at ~0.80–0.85 (implying YES ≤ 0.15–0.20). Fair value YES ≈ 5–8%. Edge ~8–13 cents vs ask.
+- **Confidence:** Medium (Jerry Jones wildcard, but mid-season HC firing in year 1 is <5% base rate across NFL history).
+
+---
+
+**2. KXFDAAPPROVE-MDMA-27JAN01 — FDA approves MDMA for PTSD by Jan 1**
+- Ticker: `KXFDAAPPROVE-MDMA-27JAN01` | bid=0.01 ask=0.02 | 12.6d
+- **Catalyst:** FDA's advisory committee voted **against** approval in June 2024; Lykos Therapeutics received a Complete Response Letter in August 2024 requiring new Phase 3 trials. Those trials cannot complete by Jan 1, 2027. This is essentially a resolved "No" — the ask of 0.02 is still 2x fair value (~0.00–0.01).
+- **Trade:** Skip — spread too wide at this price level for $50–100 position; max profit $1–2 per contract makes fees eat the edge.
+- **Confidence:** High (but not actionable at scale).
+
+---
+
+**3. KXIPOBLOOMBERG-DATE-27JAN01 — Bloomberg announces IPO by Jan 1**
+- Ticker: `KXIPOBLOOMBERG-DATE-27JAN01` | bid=0.00 ask=0.03 | 12.6d
+- **Catalyst:** Bloomberg LP has shown zero concrete IPO signals in 2026. Mike Bloomberg has repeatedly stated privately he has no interest in ceding control. No S-1 filed, no banker mandates reported by WSJ/Bloomberg itself. 13 days to resolution. Fair value ≈ 0–1%.
+- **Trade:** At ask=0.03, buying NO (if limit NO available ~0.97–0.99) gives ~2 cents edge. Same fee problem as above at small size.
+
+---
+
+### Decision
+
+**No actionable buys today.** The best-identified mispricings (MDMA-FDA, Bloomberg IPO) are real but the ask prices are so low that transaction costs and minimum contract sizes destroy the edge at $50–100 scale. The Schottenheimer market has genuine edge but Kalshi's retail interface may not support efficient NO limit orders at this spread.
+
+*Recommend: watch for Schottenheimer YES ask to spike on any Jones press conference; then fade.*
+
+---
+

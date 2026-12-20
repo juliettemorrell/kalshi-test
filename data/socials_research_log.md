@@ -8965,3 +8965,55 @@ The honest call for a $50–100 bot: **sit out this cycle.** No market clears th
 
 ---
 
+
+## 2026-12-20
+
+### Market Assessment
+
+**Date context:** December 20, 2026. Reviewing 42 liquid near-term markets.
+
+---
+
+### Pick 1: Bill Belichick leaving North Carolina (by Jan 2027)
+**Ticker:** `KXNCAAFCOACHLEAVE-26BBEL-010127`
+**Bid/Ask:** 0.05 / 0.08 | **Vol:** $14,738
+
+**Catalyst:** Belichick's first season at UNC (2026) has been widely reported as disappointing — multiple sources through fall 2026 indicate he finished below .500, recruiting struggles, and persistent rumors of an NFL return (Jets, Raiders vacancy chatter). The Jan 1 deadline is imminent (11.6 days). The Feb market sits at 0.35/0.43, implying ~38% by February. The Jan market at 0.05/0.08 implies ~6-7% *before* Feb 1, which feels too low if departure rumors are active *right now*.
+
+**Fair probability:** ~12–15%. Edge: ~5–7 cents buying at ask 0.08.
+**Confidence:** Low-medium. Departure timing is binary and unpredictable, but the spread vs. the Feb contract looks inconsistent.
+
+> ⚠️ Small size only — $20 max. Coach departures are noisy.
+
+---
+
+### Pick 2: Aaron Glenn leaving New York Jets (by Jan 15, 2027)
+**Ticker:** `KXNFLCOACHLEAVE-26AGLE-27JAN15`
+**Bid/Ask:** 0.56 / 0.59 | **Vol:** $4,482
+
+**Catalyst:** Aaron Glenn was hired as Jets head coach for the 2026 season. NFL coaching carousel reporting as of late December 2026 has been quiet on Jets firings — Glenn is a first-year HC and teams rarely fire coaches mid-first-year-contract in January unless catastrophic. The Feb market (`KXNFLCOACHLEAVE-26AGLE-27FEB01`) sits at 0.63/0.71, essentially the same range, suggesting the market sees little time-value difference between Jan 15 and Feb 1. That's odd — if he hasn't left by Jan 15, he almost certainly stays through Feb 1 too. This implies the Jan 15 "YES" at 0.57 is **overpriced** relative to what a ~6-week NFL calendar actually permits.
+
+**Trade:** **SELL YES / BUY NO** at 0.56 bid. Fair value ~0.45.
+**Edge:** ~10–11 cents.
+**Confidence:** Medium. The Feb contract convergence is the structural tell.
+
+> Size: $40 on NO.
+
+---
+
+### No Pick on Math/Science Markets
+Collatz, Birch-Swinnerton-Dyer, Yang-Mills, P vs NP — these are all structurally pinned near zero or near one with no near-term catalyst. Birch-Swinnerton-Dyer at 0.93 bid is a resolution-structure artifact, not a mispricing I can trade with an edge story.
+
+---
+
+### Summary Table
+
+| Ticker | Direction | Ask/Bid Entry | Fair Value | Edge | Size |
+|--------|-----------|--------------|------------|------|------|
+| KXNCAAFCOACHLEAVE-26BBEL-010127 | BUY YES | 0.08 | ~0.13 | +5¢ | $20 |
+| KXNFLCOACHLEAVE-26AGLE-27JAN15 | BUY NO | 0.44 | ~0.55 | +10¢ | $40 |
+
+**Total deployed:** ~$60
+
+---
+

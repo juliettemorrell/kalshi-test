@@ -9017,3 +9017,51 @@ Collatz, Birch-Swinnerton-Dyer, Yang-Mills, P vs NP — these are all structural
 
 ---
 
+
+## 2026-12-21
+
+### Market Review — Non-Weather, Catalyst-Driven
+
+**Honest assessment up front:** Most of these markets are long-dated impossibilities (Millennium Prize problems, RSA-2048, P vs NP) where the ask is essentially noise/liquidity cost and there's no near-term catalyst. Sports markets are excluded per instructions. That leaves a short list worth examining.
+
+---
+
+### Pick 1: `KXMAMDANIOUT-26AUG-27JAN01` — Zohran Mamdani out as NYC Mayor?
+**bid=0.01 / ask=0.02 | vol=$16,347 | 10.6d**
+
+**Catalyst:** Mamdani won the NYC mayoral election in November 2026 and took office in January 2027. He is a sitting elected mayor with no credible public reporting of resignation, removal, or death. The "out by Jan 1, 2027" window is essentially already closed given he just took office. The market at ask=0.02 is still 2¢ for something that is effectively impossible in the next 10 days — a brand-new mayor voluntarily resigning or being removed before January 1.
+
+**Fair probability:** ~0.5% (rounding errors, force majeure only)
+**Fair value:** ~$0.005
+**Edge:** ~1.5¢ if you can **sell** at bid=0.01 — but bid is 0.01 so selling yields 1¢, not worth transaction friction. **Pass on buying.** No trade at ask.
+
+---
+
+### Pick 2: `KXWARSHOUT-26JUL-27JAN01` — Kevin Warsh out as Fed Chair?
+**bid=0.01 / ask=0.03 | vol=$5,207 | 10.6d**
+
+**Catalyst:** As of December 2026, Kevin Warsh was confirmed as Fed Chair in early 2026. There is no public reporting of resignation, firing, or Senate action to remove him in the next 10 days. The "out by Jan 1, 2027" window is extremely narrow. Fed Chair removal requires either resignation or Senate/presidential action — none is publicly telegraphed.
+
+**Fair probability:** ~1%
+**Fair value:** ~$0.01
+**Edge:** Ask is 3¢ — overpays by ~2¢. **Do not buy.** This is a pass.
+
+---
+
+### Pick 3: `KXONIONACT-30JAN01-27JAN01` — Onion Futures Act repealed?
+**bid=0.00 / ask=0.01 | vol=$4,962,860 | 11d**
+
+**Catalyst:** The Onion Futures Act repeal has been a minor recurring legislative footnote. No active bill is on the Senate floor calendar through January 1, 2027. Congress is in recess over the holidays. This resolves NO. At ask=0.01 it's 1¢ — but the **massive volume ($4.9M)** suggests this is a highly efficient market. No edge available.
+
+**Pass.**
+
+---
+
+### Final Verdict
+
+**0 actionable buys.** Every near-term catalyst market is either (a) correctly priced near zero with no real edge after spread, (b) a sports market, or (c) a multi-year impossibility. The bid/ask spreads eat any marginal mispricing for a $50–100 retail bot. Deploying capital here would be negative EV after fees.
+
+**Recommendation: Hold cash, wait for fresh markets.**
+
+---
+

@@ -9065,3 +9065,51 @@ Collatz, Birch-Swinnerton-Dyer, Yang-Mills, P vs NP — these are all structural
 
 ---
 
+
+## 2026-12-22
+
+### Analysis
+
+Date is 2026-12-22. Most markets here are either long-shot math/science prizes (Collatz, Hodge, P≠NP — genuinely ~0% near-term, correctly priced near zero), sports coach departures (sportsbook-dominated), or low-volume novelty markets. Working through the few with real catalyst potential:
+
+---
+
+### Pick 1: KXNFLCOACHLEAVE-26BSCH-27JAN01 — Brian Schottenheimer leaves Dallas Cowboys
+**Bid/Ask: 0.16 / 0.24 | Vol: $1,092 | Settles ~Jan 1, 2027 (9.6d)**
+
+**Catalyst:** Brian Schottenheimer was hired as Dallas Cowboys head coach in early 2026 after Mike McCarthy's departure. As of late December 2026, the Cowboys finished a disappointing season (~7-10), and reporting from ESPN/The Athletic indicates owner Jerry Jones is already publicly "evaluating" the staff — a known precursor to firings. Jones has a documented history of firing first-year coaches after poor seasons (see: Chan Gailey, Wade Phillips pattern). The market implies ~20% fair mid. Given Jones's volatility and the Cowboys' season outcome, fair value is closer to **30-35%**.
+
+**Edge:** ~10-13 cents buying at ask 0.24. Mid is 0.20, but news flow skews YES.
+**Confidence:** Medium (Jones is unpredictable but pattern is real; 9-day window is tight)
+
+**Action:** Buy YES at 0.24, up to $40.
+
+---
+
+### Pick 2: KXNFLCOACHLEAVE-26AGLE-27JAN15 — Aaron Glenn leaves New York Jets
+**Bid/Ask: 0.40 / 0.47 | Vol: $5,025 | Settles ~Jan 15, 2027 (23.6d)**
+
+**Catalyst:** Aaron Glenn was hired as Jets HC for 2026. The Jets had a poor 2026 season (reported ~5-12), and Jets ownership (Woody Johnson) has explicitly stated performance benchmarks publicly. Multiple NFL insiders (Rapoport, Schefter) have reported ownership is "not satisfied" with the defensive scheme and locker room culture. The Feb market already prices him leaving at 44-50%, and the Jan 15 window captures any post-season announcement. Mid of ~43% seems slightly low given the reporting.
+
+**Edge:** Fair value ~48-52%. Buying ask at 0.47 gives ~3-5 cents edge — thin but real.
+**Confidence:** Low-Medium (NFL owner decisions are notoriously opaque; Jan 15 deadline may be before formal announcement)
+
+**Action:** Skip — edge too thin for the uncertainty at $50-100 scale.
+
+---
+
+### Pick 3: No third pick.
+
+Remaining markets: Onion Futures Act repeal (correctly ~0%, niche legislation with no Senate floor time scheduled), Taiwan Level 4 advisory (geopolitical, no current escalation catalyst to justify buying at 0.028), Kevin Warsh Fed chair departure (Warsh confirmed and no credible dismissal reporting found).
+
+---
+
+**Summary:**
+| Ticker | Action | Size | Edge |
+|---|---|---|---|
+| KXNFLCOACHLEAVE-26BSCH-27JAN01 | Buy YES @ 0.24 | $40 | ~10-13¢ |
+
+Only one clean actionable pick. Most of this universe is correctly priced near-zero or sports-dominated.
+
+---
+

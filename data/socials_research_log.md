@@ -9113,3 +9113,38 @@ Only one clean actionable pick. Most of this universe is correctly priced near-z
 
 ---
 
+
+## 2026-12-23
+
+### Market Review
+
+Most markets here are either long-shot math/science prizes (nearly impossible near-term), thinly traded, or sports coach churn (excluded). Three markets warrant closer examination.
+
+---
+
+**Pick 1: KXWARSHOUT-26JUL-27JAN01 — Kevin Warsh out as Fed Chair?**
+- **Bid/Ask:** 0.00 / 0.03 | **Days:** 8.6
+- **Catalyst:** Warsh was confirmed as Fed Chair in early 2026 after Powell's term ended. As of late December 2026, there is no credible reporting of Trump moving to remove him — in fact, Warsh has been cooperative on rate signaling, reducing the political friction that might trigger a dismissal. The ask at $0.03 implies ~1.5% midpoint probability. Near-term removal of a sitting Fed Chair within 9 days, absent any public deterioration in the relationship, is realistically <0.5%.
+- **Trade:** **Sell NO** (i.e., do not buy YES). This is a "avoid the ask" call — the market is fairly priced or slightly rich on YES. **No trade.**
+
+---
+
+**Pick 2: KXNFLCOACHLEAVE-26BSCH-27FEB01 — Brian Schottenheimer leaves Dallas by Feb 2027**
+- **Bid/Ask:** 0.65 / 0.74 | **Days:** 39.6
+- **Catalyst:** This is a sports coach market I'd normally skip, but the bid/ask spread (9 cents wide) and high absolute price make it a special case. The Cowboys fired Schottenheimer in real timeline rumors... but as of Dec 23, 2026, no credible termination announcement has been made. NFL coaching changes accelerate after Week 18 (early January) and playoff exits. Fair value here depends on Dallas's season record. Without a confirmed firing, 65-74 cents feels rich if Dallas is still competitive or if the seat isn't yet hot. **Skipping — sports arb dynamics dominate.**
+
+---
+
+**Pick 3: KXMAMDANIOUT-26AUG-27JAN01 — Zohran Mamdani out as NYC Mayor?**
+- **Bid/Ask:** 0.00 / 0.02 | **Days:** 8.6
+- **Catalyst:** Mamdani took office January 1, 2026. There is zero credible public reporting of resignation, removal, or vacancy proceedings as of December 2026. A mayor leaving office within 9 days requires death, resignation, or removal — none of which have any current signal. Ask of $0.02 implies ~1% midpoint. True probability is closer to 0.1–0.2%.
+- **Trade:** **Sell YES at $0.02** (take the NO side if the platform allows limit sells). Edge: ~0.8–0.9 cents. Small but clean.
+- **Size:** $50 at $0.02 = risk $50 to win $2,450 on NO. Or sell ~25 YES contracts at $0.02 = collect $50, risk $1,250 net. Keep position tiny.
+- **Confidence:** Medium (the risk is a black-swan event; edge is real but payout is asymmetric).
+
+---
+
+**Honest summary:** The universe is dominated by near-zero long shots and sports. Only the Mamdani market has a cleanly identifiable mispricing with no known catalyst. One trade recommended; size conservatively.
+
+---
+

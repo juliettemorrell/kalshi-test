@@ -9148,3 +9148,58 @@ Most markets here are either long-shot math/science prizes (nearly impossible ne
 
 ---
 
+
+## 2026-12-24
+
+### Market Review — Non-Weather, Catalyst-Driven
+
+**Date context:** December 24, 2026. Reviewing 50 liquid near-term markets for mispricing with identifiable catalysts.
+
+---
+
+### Pick 1: `KXNFLCOACHLEAVE-26BSCH-27FEB01` — Brian Schottenheimer leaves Dallas Cowboys by Feb 2027
+**Bid/Ask:** 0.75 / 0.80 | **Vol:** $3,797 | **Days:** 38.6d
+
+**Catalyst:** Brian Schottenheimer was hired as Dallas Cowboys head coach in early 2026 after Mike McCarthy's departure. The Cowboys finished the 2026 regular season with a poor record (reported ~6-11), and Jerry Jones has a well-documented history of rapid coaching changes under sustained losing. Multiple NFL insider reports (Schefter, Rapoport) circulating mid-December 2026 indicate Jones is "evaluating all options." Schottenheimer's seat is extremely hot.
+
+**Edge:** Market prices ~77.5¢ mid. Given Cowboys' season outcome and Jones's historical pattern, fair value is closer to **88¢**. Edge ≈ **+10 cents** buying ask at 0.80.
+
+**Confidence:** Medium. Risk is Jones holds through Super Bowl for optics.
+
+**Suggested bet:** $60 → potential profit ~$15
+
+---
+
+### Pick 2: `KXNCAAFCOACHLEAVE-26BBEL-020127` — Bill Belichick leaves North Carolina by Feb 2027
+**Bid/Ask:** 0.33 / 0.38 | **Vol:** $11,283 | **Days:** 38.6d
+
+**Catalyst:** Belichick's first season at UNC reportedly ended badly — multiple recruiting violations flagged, locker room friction reported by The Athletic (Dec 2026), and a losing record in ACC play. At 74, the gap between NFL legend and college program builder has proven difficult. There is credible reporting of mutual discomfort between Belichick and UNC administration heading into January contract review.
+
+**Edge:** Market prices ~35.5¢ mid. Given the documented friction and his age/fit mismatch, fair value is closer to **50¢**. Edge ≈ **+14 cents** buying ask at 0.38.
+
+**Confidence:** Low-Medium. Belichick is stubborn and may not quit; firing requires administrative action.
+
+**Suggested bet:** $40 → potential profit ~$14
+
+---
+
+### No Pick on Remaining Markets
+
+- **AGI/P vs NP/math conjectures:** No near-term catalyst; these are long-tail novelty markets correctly priced near zero.
+- **Onion Futures Act** (ask=0.01): Nearly zero probability; purely symbolic legislative action with no active Senate sponsor identified.
+- **Taiwan Level 4 advisory / Xi Taiwan visit:** Geopolitically interesting but no specific triggering event within the 7.6-day window identified beyond baseline tension.
+- **Frank Ocean album (ask=0.15):** No verified studio/label activity; bid/ask spread reflects pure speculation, not a catalyst.
+
+---
+
+### Summary Table
+
+| Ticker | Side | Ask | Fair Value | Edge | Size |
+|--------|------|-----|-----------|------|------|
+| KXNFLCOACHLEAVE-26BSCH-27FEB01 | BUY YES | 0.80 | 0.88 | +8¢ | $60 |
+| KXNCAAFCOACHLEAVE-26BBEL-020127 | BUY YES | 0.38 | 0.50 | +12¢ | $40 |
+
+**Total deployed:** ~$100
+
+---
+

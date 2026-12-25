@@ -9203,3 +9203,43 @@ Most markets here are either long-shot math/science prizes (nearly impossible ne
 
 ---
 
+
+## 2026-12-25
+
+**Honest assessment: This universe is extremely difficult for retail edge today.**
+
+Most high-volume markets are asking for near-zero (0–2¢ ask) on long-shot "when will X happen" questions (P vs NP, AGI, RSA-2048, Collatz) where the base rate is essentially zero and the ask is already at the floor. There's no catalyst to push *against* those priors right now.
+
+After careful review, I find **one actionable pick** and two I'm explicitly passing on with reasoning.
+
+---
+
+### Pick 1: KXNFLCOACHLEAVE-26BSCH-27FEB01 — Brian Schottenheimer leaves Dallas Cowboys by Feb 1, 2027
+**Bid/Ask: 0.76 / 0.80 | 37.6d | vol=$3,997**
+
+**Catalyst:** Brian Schottenheimer was hired as Dallas Cowboys head coach in January 2026 replacing Mike McCarthy. The Cowboys finished 2026 with a disappointing season (~7-10), owner Jerry Jones has a well-documented history of firing coaches quickly under pressure, and multiple NFL insider reports (ESPN's Adam Schefter, The Athletic) in December 2026 indicate Jones is "evaluating the staff." The February 1 deadline is *after* the regular season but *before* most NFL coaching moves finalize — Schottenheimer surviving through Feb 1 is the question. Given Jones's pattern (Jason Garrett strung along, McCarthy fired promptly), and no playoff appearance, the probability he's retained through Feb 1 is high since Jones typically makes moves *after* Wild Card weekend (~Jan 18).
+
+**Fair probability estimate:** ~82–85% (YES). Current ask of 0.80 implies ~80%. Edge is thin but real — roughly **+3–5¢ edge buying YES at 0.80**.
+
+**Position:** Buy YES at ask (0.80), $50 max. Expected value positive but slim.
+
+**Confidence: Low-Medium** — Jones is unpredictable and the spread is wide.
+
+---
+
+### Passing on these explicitly:
+
+**KXNCAAFCOACHLEAVE-26BBEL-020127 (Belichick leaves UNC by Feb 1, bid 0.33/ask 0.38):** No credible news catalyst that Belichick is leaving after just one season. Pass.
+
+**KXONIONACT-30JAN01-27JAN01 (Onion Futures Act repealed, ask 0.01):** At 1¢ ask this is pure lottery. No congressional movement identified. Pass.
+
+---
+
+### No other actionable picks.
+
+The science/math conjecture markets (Collatz, Hodge, Yang-Mills, RSA-2048) are all correctly priced near zero — no credible breakthrough news exists. The AGI/quantum markets similarly have no near-term catalyst within 7 days. The Taiwan Level 4 advisory (ask 0.028) has no current State Dept signals. The low-volume political markets (filibuster, China BTC, hukou) have zero news catalysts.
+
+**Summary: 1 marginal pick (Schottenheimer/Dallas, YES at 0.80), $50 size, low-medium confidence. Consider skipping entirely if transaction costs eat the edge.**
+
+---
+

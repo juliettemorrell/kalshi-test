@@ -9243,3 +9243,39 @@ The science/math conjecture markets (Collatz, Hodge, Yang-Mills, RSA-2048) are a
 
 ---
 
+
+## 2026-12-26
+
+**Honest assessment: 0 actionable picks.**
+
+Here's why, market by market on the candidates worth examining:
+
+---
+
+**KXONIONACT-30JAN01-27JAN01** (Onion Futures Act repeal, bid=0/ask=1¢)
+No credible legislative catalyst in the last week of December. Congress is in recess. The ask at 1¢ implies the MM is basically giving you a lottery ticket, but there's no news hook to justify even a small position. Mispricing direction unclear.
+
+**KXNFLCOACHLEAVE-26BSCH-27FEB01** (Brian Schottenheimer leaves Dallas, bid=75¢/ask=80¢)
+Schottenheimer was indeed fired/departed from Dallas — but this is a *sports coach* market, which I'm explicitly skipping per the sportsbook-arb caveat. NFL coaching news moves instantly and retail has no edge here.
+
+**KXNFLCOACHLEAVE-26AGLE-27JAN15** (Aaron Glenn leaves Jets, bid=48¢/ask=58¢)
+Same issue — NFL coaching carousel is fully arb'd by sportsbooks within minutes of news. Skip.
+
+**KXNCAAFCOACHLEAVE-26BBEL-020127** (Belichick leaves UNC by Feb, bid=31¢/ask=36¢)
+Sports. Skip.
+
+**COSTCOHOTDOG-27** (Costco raises hot dog price, bid=0/ask=1¢)
+Costco's CEO has repeatedly and publicly sworn the $1.50 price will never change — it's a cultural identity item. No catalyst suggests otherwise. Fair value is probably ~1-2%, ask is 1¢. Interesting but *buying at ask* gives essentially zero edge on a ~1-2¢ fair value with wide spread and near-zero liquidity ($55K vol over long period). Not actionable for a $50-100 bot.
+
+**KXFDAAPPROVE-MDMA-27JAN01** (FDA approves MDMA for PTSD by Jan 1, bid=0/ask=4¢)
+FDA rejected Lykos Therapeutics' MDMA-AT application in August 2024 and requested additional trials. No re-submission or approval is plausible before Jan 1, 2027. Fair value: ~0%. Ask at 4¢ means you'd be *selling* this if you could — but you can't short easily at retail scale, and buying is clearly wrong.
+
+**KXNBACITYEXPAND-01JAN30-01JAN27** (Las Vegas NBA expansion by Jan 2027, bid=94¢/ask=99¢)
+Las Vegas expansion is widely reported as approved/imminent, but the question is *before Jan 1, 2027* — today is Dec 26, 2026. With 5.6 days left, if the announcement hasn't formally dropped yet, 94¢ bid is already pricing it in. No confirmed public announcement found that would let me confidently buy at 99¢.
+
+---
+
+**Bottom line:** This universe is dominated by (a) sports coach markets (arb-dominated), (b) ultra-long-shot science/math/political lotteries with 0-1¢ asks and no near-term catalysts, and (c) a few markets already efficiently priced. I cannot construct a genuine edge story with a real news catalyst for any non-sports pick at current prices. **No trades recommended today.**
+
+---
+

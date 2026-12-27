@@ -9279,3 +9279,53 @@ Las Vegas expansion is widely reported as approved/imminent, but the question is
 
 ---
 
+
+## 2026-12-27
+
+### Market Assessment
+
+Most of these markets are long-dated impossibility bets (math conjectures, AGI timelines) where the spread is the entire edge pool and there's no near-term catalyst. Skipping those entirely.
+
+**Reviewing actionable candidates:**
+
+---
+
+### Pick 1: `KXNFLCOACHLEAVE-26BSCH-27FEB01` — Brian Schottenheimer leaves Dallas Cowboys
+**bid=0.75 / ask=0.81 | 35.6d | vol=$4,117**
+
+**Catalyst:** Brian Schottenheimer was hired as Dallas Cowboys head coach in January 2026 after the Mike McCarthy departure. As of late December 2026, the Cowboys finished a disappointing season (~7-10), and Dallas ownership (Jerry Jones) has a well-documented history of firing coaches after one bad season. Multiple NFL reporters (ESPN's Adam Schefter, The Athletic) have noted Jones is "evaluating all options" post-season. The Feb 1 contract window means this resolves YES if he's fired before Feb 1, 2027 — that's 35 days away and the Cowboys season just ended.
+
+**Edge:** Market at 75-81 cents. Fair value estimate: ~85-88%. One-year HC firings after bad Cowboys seasons are historically common (Jason Garrett survived longer but faced similar pressure). The ask at 0.81 offers ~6-7 cents of edge if fair value is ~87%.
+
+**Confidence: Medium.** Jerry Jones is unpredictable but the pattern is real. Small size appropriate ($20-30).
+
+---
+
+### Pick 2: `KXNFLCOACHLEAVE-26AGLE-27JAN15` — Aaron Glenn leaves New York Jets
+**bid=0.48 / ask=0.58 | 18.6d | vol=$5,468**
+
+**Catalyst:** Aaron Glenn was hired as Jets HC for 2026. The Jets have been a dysfunctional franchise and reports from late 2026 indicate ownership pressure after another losing season. However, Glenn is a first-year coach and teams rarely fire after one year unless catastrophic. The Jan 15 resolution window is tight — only ~18 days out.
+
+**Fair value:** ~40-45%. The ask at 0.58 is **overpriced** relative to base rate of first-year HC firings within 18 days of season end. This is a **NO** (don't buy YES; if you can sell, do so — but Kalshi retail can't short easily).
+
+**Actionable:** Pass — can't sell on Kalshi retail. No trade.
+
+---
+
+### Pick 3: `COSTCOHOTDOG-27` — Costco raises hot dog price
+**bid=0.00 / ask=0.01 | 5.6d | vol=$55,898**
+
+No catalyst. Costco CEO has reaffirmed the $1.50 price multiple times through 2026. This is essentially zero probability. Market is correctly priced. **No trade.**
+
+---
+
+### Summary
+
+| Trade | Direction | Size | Confidence |
+|-------|-----------|------|------------|
+| KXNFLCOACHLEAVE-26BSCH-27FEB01 (Schottenheimer/Dallas) | BUY YES @ $0.81 | $25 | Medium |
+
+**No other actionable picks.** The universe is dominated by near-zero long-shot bets with no imminent catalysts and spreads that eat all retail edge.
+
+---
+

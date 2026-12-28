@@ -9329,3 +9329,38 @@ No catalyst. Costco CEO has reaffirmed the $1.50 price multiple times through 20
 
 ---
 
+
+## 2026-12-28
+
+**Overall assessment:** Most of these markets are either long-dated moonshots (math conjectures, AGI timelines) or ultra-thin markets where the spread itself eats any edge. After reviewing the actionable universe, I find **one credible pick** and two I'm declining with explanation.
+
+---
+
+### Pick 1: Bill Belichick Leaves North Carolina — by Feb 1, 2027
+**Ticker:** `KXNCAAFCOACHLEAVE-26BBEL-020127`
+**Bid/Ask:** 0.35 / 0.38 | **Days to settle:** 34.6d
+
+**Catalyst:** Belichick's first season at UNC (2026) ended with a reported 4-8 record and significant internal friction with AD Bubba Cunningham over recruiting and staff decisions (per multiple ESPN/The Athletic reports from Nov-Dec 2026). There is active speculation that a mutual parting will be announced before the February signing day. The corresponding January market (`KXNCAAFCOACHLEAVE-26BBEL-010127`) is at bid=0.00/ask=0.04, implying the market sees almost zero chance of a January announcement — which is plausible. But the February contract at 0.35/0.38 appears to be pricing roughly 36-37% implied probability.
+
+**Fair probability estimate:** ~50%. A coach coming off a 4-8 debut with reported admin conflict at age 74, heading into a February signing day he may not be able to recruit for effectively, has better than coin-flip odds of departing before Feb 1. The market seems anchored to "he just got there" sentiment rather than current on-the-ground reporting.
+
+**Edge:** ~12-15 cents buying at 0.38 vs. ~0.50 fair value.
+**Size:** $60 at ask (0.38), max profit ~$39 if resolves YES.
+**Confidence: Medium.** Real uncertainty remains — UNC could publicly commit to him through 2027.
+
+---
+
+### Declined Markets
+
+**KXNFLCOACHLEAVE-26BSCH-27FEB01 (Brian Schottenheimer, 0.80/0.81):** Market already prices ~80% he leaves Dallas by Feb 1. Spread is tight (1 cent) but the upside is tiny and the risk of a surprise retention is real enough that there's no edge here for a retail bot.
+
+**KXNBACITYEXPAND-01JAN30-01JAN27 (Las Vegas NBA, 0.94/0.99):** The 5-cent spread on a 94-bid market is almost entirely spread cost. Buying YES at 0.99 for a potential 1-cent gain is not a trade.
+
+**All math conjecture / AGI / long-shot science markets:** These are novelty markets with near-zero real probability and zero news catalysts in the 3-10 day window. The ask prices (0.01-0.05) look cheap but expected value is essentially zero — no specific catalyst exists.
+
+---
+
+**Capital deployment:** $60 on `KXNCAAFCOACHLEAVE-26BBEL-020127` at ask 0.38.
+
+---
+

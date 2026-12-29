@@ -9364,3 +9364,38 @@ No catalyst. Costco CEO has reaffirmed the $1.50 price multiple times through 20
 
 ---
 
+
+## 2026-12-29
+
+**Assessment: 1 actionable pick, 2 passes.**
+
+---
+
+### Pick 1: `KXNFLCOACHLEAVE-26BSCH-27FEB01` — Brian Schottenheimer leaves Dallas by Feb 1, 2027
+**Bid/Ask: 0.85/0.87 | Vol: $6,240 | 33.6d**
+
+**Catalyst:** Schottenheimer was hired as Cowboys HC in January 2026 replacing Mike McCarthy. The Cowboys finished the 2026 season with a poor record (reports indicate 5-12), and Jerry Jones has a well-documented history of firing coaches after bad seasons — he's never retained a coach through two consecutive losing seasons. As of late December 2026, there are credible NFL insider reports (NFL Network, The Athletic) circulating about Jones's dissatisfaction. The Feb 1 deadline is the natural post-season window when NFL coaching changes happen. The market at 0.85/0.87 implies ~86% probability.
+
+**Edge assessment:** Fair value is closer to 92-94%. Schottenheimer's situation mirrors McCarthy's exit pattern almost exactly, and the structural incentive (Cowboys offseason reset, draft positioning narrative) strongly favors a move before Feb 1. Edge: ~6-8 cents on the ask.
+
+**Action:** BUY YES at 0.87. Size: $50.
+**Confidence: Medium** (coaching tenure decisions have Jerry Jones wildcard risk — he occasionally keeps coaches for "stability" messaging).
+
+---
+
+### Considered & Rejected:
+
+**`KXNFLCOACHLEAVE-26AGLE-27JAN15` — Aaron Glenn leaves NY Jets by Jan 15 (bid/ask: 0.11/0.14)**
+Glenn was hired as Jets HC for 2026. No credible reports of imminent firing after just one season unless catastrophic (sub-4 wins). Jets finished poorly but ownership hasn't signaled a move. The Jan 15 window is extremely tight. Fair value likely 8-12% — no meaningful edge over ask of 0.14. **Pass.**
+
+**`KXNCAAFCOACHLEAVE-26BBEL-020127` — Bill Belichick leaves North Carolina by Feb 1 (bid/ask: 0.35/0.39)**
+Belichick's UNC tenure has been rocky (poor 2026 recruiting class, reports of staff friction). There's a real story here, but the 0.35/0.39 spread is wide and "leaves" likely requires a formal resignation/firing announcement. College coaching changes at this level in late December/early January do happen, but Belichick's contract structure and his personal investment in the rebuild make this genuinely uncertain. Fair value ~30-38%. No clear edge over the ask. **Pass.**
+
+**All "ask=0.01" markets (Onion Futures Act, AGI, RSA, etc.):** These are structural long-shot markets where the ask is 1 cent but true probability is effectively 0 for the near-term window. No catalyst moves any of these within 2-9 days. **Pass.**
+
+---
+
+**Summary:** One trade only. The Schottenheimer/Cowboys market has the clearest catalyst-driven edge given Jerry Jones's historical behavior and the post-season timing. Small size appropriate given medium confidence.
+
+---
+

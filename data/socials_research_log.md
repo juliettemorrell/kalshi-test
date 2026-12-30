@@ -9399,3 +9399,57 @@ Belichick's UNC tenure has been rocky (poor 2026 recruiting class, reports of st
 
 ---
 
+
+## 2026-12-30
+
+**Honest assessment: 0 actionable picks today.**
+
+Here's why each candidate fails:
+
+---
+
+### What I Looked At
+
+**KXONIONACT-30JAN01-27JAN01** (Onion Futures Act repeal, bid=0, ask=0.01)
+No credible legislative catalyst. The Onion Futures Act is a perennial curiosity with zero active congressional momentum as of late December 2026. Market is already priced at near-zero. No edge — it's correctly priced.
+
+**KXNFLCOACHLEAVE-26BSCH-27FEB01** (Schottenheimer leaves Dallas, bid=0.83, ask=0.87)
+Sports sportsbook arb territory — explicitly excluded per instructions.
+
+**KXNCAAFCOACHLEAVE-26BBEL-020127** (Belichick leaves UNC by Feb, bid=0.34, ask=0.39)
+Sports coaching — excluded category.
+
+**KXFDAAPPROVE-MDMA-27JAN01** (FDA approve MDMA for PTSD, bid=0, ask=0.04)
+The FDA rejected MDMA therapy (Lykos/MAPS) in August 2024 and requested additional trials. No credible resubmission or approval pathway closes by Jan 1, 2027. Near-zero is correct pricing. No edge.
+
+**KXIPOBLOOMBERG-DATE-27JAN01** (Bloomberg IPO announcement, bid=0, ask=0.02)
+Bloomberg LP has shown no public IPO signals. Michael Bloomberg has repeatedly declined. No catalyst. Correctly priced at zero.
+
+**KXLLMCHESS-30-27** (LLM beats chess grandmaster, bid=0, ask=0.04)
+No LLM has achieved this; chess-specific models are separate. Correctly priced near zero.
+
+**KXNBACITYEXPAND-01JAN30-01JAN27** (Las Vegas NBA expansion, bid=0.69, ask=0.98)
+Wildly wide spread (29 cents). This looks like a mispriced illiquid market, but the 1.6-day window and $1,409 volume make fill and exit unreliable for a $50–100 bot. The bid/ask spread alone would consume all edge. Pass.
+
+**KXNCAAFCOACHLEAVE-26DSWI-020127** (Dabo Swinney leaves Clemson, bid=0.17, ask=0.29)
+Sports — excluded.
+
+---
+
+### Why No Picks Today
+
+The near-term (≤2 day) markets are either:
+- Correctly priced at near-zero with no live catalyst
+- Sports (excluded)
+- Illiquid with spreads that eat all retail edge
+
+The 8–33 day markets (RSA factoring, Collatz, Yang-Mills, Hodge) are math millennium-class problems with zero realistic resolution probability in the window. They're correctly priced at zero.
+
+No catalyst-driven mispricing is identifiable with enough confidence to deploy $50–100 today.
+
+---
+
+**Recommendation: Hold cash, check again after Jan 1 rollover when new markets open.**
+
+---
+

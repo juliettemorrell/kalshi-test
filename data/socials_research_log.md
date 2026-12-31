@@ -9453,3 +9453,40 @@ No catalyst-driven mispricing is identifiable with enough confidence to deploy $
 
 ---
 
+
+## 2026-12-31
+
+**Honest assessment: 0 actionable picks.**
+
+Here's why, market by market on the candidates worth explaining:
+
+---
+
+**KXNBACITYEXPAND (Las Vegas NBA team, bid=0.95/ask=0.99, 0.6d)**
+This looks like the only market with real probability baked in. The Las Vegas NBA expansion has been widely reported — the league awarded a franchise to Las Vegas (originally targeting 2027-28 season). But the bid/ask spread (0.95/0.99) leaves essentially zero edge for a buyer, and selling at 0.95 on something that's near-certain to resolve YES is reckless for a $50-100 bot. No trade.
+
+**KXBSCH (Brian Schottenheimer leaves Dallas, bid=0.82/ask=0.87, 31.6d)**
+High probability market. Schottenheimer was hired as Cowboys HC in early 2026, so "leaves Dallas" within this resolution window seems unlikely *because he just arrived* — but I don't have a clear enough read on the resolution criteria (does it mean fired, resigned, or lateral move?) to trust this. Spread is wide enough to hurt. No trade.
+
+**KXAGLE (Aaron Glenn leaves NY Jets, bid=0.14/ask=0.20, 14.6d)**
+Glenn was hired as Jets HC. No credible reporting I can cite as of Dec 31 2026 that he's on the way out within two weeks. Spread is 6 cents wide on a ~15-20 cent market — that's brutal for a small bot. No trade.
+
+**All the bid=0/ask=0.01 or bid=0/ask=0.05 markets (AGI, P vs NP, Collatz, RSA-2048, Onion Futures Act, etc.)**
+These are all deep long-shot "when will X happen" markets priced at essentially zero. They are correctly priced near zero. There is no catalyst making any of these materially more likely by Jan 1 resolution. Buying at $0.01 on 1-day markets is burning money on juice.
+
+**KXQUANTUM-27 (bid=0.003/ask=0.016)**
+Spread is ~1.3 cents wide on a 1-3 cent fair value. Even if directionally correct, the juice destroys any edge.
+
+---
+
+**Why no picks today:**
+
+1. The liquid markets (AGI, math conjectures, P vs NP) are correctly priced near zero — no catalyst.
+2. The only market with real probability baked in (Las Vegas NBA) has zero exploitable spread.
+3. Coach departure markets have wide bid/ask spreads that exceed any realistic edge for a $50-100 position.
+4. Resolution windows are mostly <1 day, meaning even correct directional calls get destroyed by spread.
+
+**Recommendation:** Hold cash. The current universe has no catalyst-driven mispricing where edge > spread for a retail-sized position. Check back when new short-term markets open.
+
+---
+

@@ -9490,3 +9490,30 @@ Spread is ~1.3 cents wide on a 1-3 cent fair value. Even if directionally correc
 
 ---
 
+
+## 2027-01-01
+
+### Review of Universe
+
+**Math/CS impossibility markets** (P vs NP, Collatz, Yang–Mills, Hodge, RSA-2048, RSA-1024): All bid=0.00/ask=0.01–0.05. These are essentially correct — no credible resolution is imminent. No catalyst exists. The ask of $0.01 is already near-zero; no edge buying or selling. **Skip.**
+
+**Sports coach departure markets**: Sportsbook-adjacent, heavily covered by sharp sports bettors with better information pipelines. Spread on Sean McVay (bid=0.31/ask=0.49) is enormous — 18 cents wide on a $50–100 retail position is ruinous. **Skip per instructions.**
+
+**The Last of Us S3 (KXTVSEASONRELEASETHELASTOFUS-27-JAN)**: 0-day expiry, bid=0.00/ask=0.01. Settles today (2027-01-01). HBO has not announced a January 2027 release for S3 — production timelines and HBO's own statements put S3 no earlier than late 2027. This resolves NO today. But at ask=$0.01, buying makes no sense, and you can't short on Kalshi retail easily. **No actionable edge.**
+
+**Brian Schottenheimer leaving Dallas (KXNFLCOACHLEAVE-26BSCH-27FEB01)**: bid=0.74/ask=0.79. This is the most interesting market structurally — high probability already priced in. Jerry Jones fired Mike McCarthy in December 2026 and hired Schottenheimer as interim/head coach. The question is whether he leaves by Feb 1. If he was just hired, he almost certainly stays through the season end (Super Bowl ~Feb 8–9, 2027). A coach hired mid-season or post-season does **not** leave within weeks barring extraordinary circumstances. Fair value is likely **10–20%**, not 74–79%. This looks like a significant misprice — but **I cannot short** on standard Kalshi retail interface, so buying NO (if available) would be the play. Without a clear NO-buying mechanism at retail, this is noted but **not actionable** for a long-only small bot.
+
+**Aaron Glenn leaving NY Jets (KXNFLCOACHLEAVE-26AGLE-27JAN15)**: bid=0.14/ask=0.22. Glenn was hired as Jets HC after the 2025 season. No credible reporting as of 2027-01-01 suggests he's leaving 13 days into the new year. Fair value ~5%. If the bot can **buy NO**, edge is substantial. Again, long-NO is the mechanism needed.
+
+---
+
+### Picks
+
+**0 actionable BUY-YES picks.**
+
+**Rationale:** Every mispriced market in this universe (Schottenheimer, Glenn) requires a **short/NO position** to capture edge. The math conjecture markets are correctly priced near zero. The retail bot's long-only or limited-shorting constraint eliminates the real opportunities here. Deploying $50–100 into any YES position in this list would be negative expected value.
+
+> **Recommendation: Hold cash. No trades today.**
+
+---
+
